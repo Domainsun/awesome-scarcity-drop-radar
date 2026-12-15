@@ -1,0 +1,143 @@
+{
+  "license": "MIT",
+  "updatedAt": "2026-12-15",
+  "description": "15 official human-facing public portals across China for short-window housing, civil service / hospital waitlists, and clearing admissions, paired with starter keyword filters.",
+  "commonNoiseKeywords": ["采购", "招标", "中标", "成交", "竞价", "单一来源", "废标", "决算", "预算"],
+  "portals": [
+    {
+      "id": "sz-housing",
+      "category": "public-housing",
+      "region": "深圳",
+      "name": "深圳市住房和建设局 · 住房保障通知公告",
+      "homepageUrl": "https://zjj.sz.gov.cn/ztfw/zfbz/tzgg2017/index.html",
+      "signalKeywords": ["公租房", "保租房", "安居", "人才", "认租", "配租", "配售", "选房", "轮候"],
+      "typicalWindow": "5-7 days"
+    },
+    {
+      "id": "bj-housing",
+      "category": "public-housing",
+      "region": "北京",
+      "name": "北京市住房和城乡建设委员会 · 住房保障",
+      "homepageUrl": "https://zjw.beijing.gov.cn/",
+      "signalKeywords": ["公租房", "保租房", "共有产权", "配租", "摇号", "选房"],
+      "typicalWindow": "5-10 days"
+    },
+    {
+      "id": "sh-housing",
+      "category": "public-housing",
+      "region": "上海",
+      "name": "上海市房屋管理局 · 住房保障",
+      "homepageUrl": "https://fgj.sh.gov.cn/",
+      "signalKeywords": ["公租房", "保租房", "共有产权", "供应", "选房"],
+      "typicalWindow": "5-10 days"
+    },
+    {
+      "id": "gz-housing",
+      "category": "public-housing",
+      "region": "广州",
+      "name": "广州市住房和城乡建设局 · 住房保障",
+      "homepageUrl": "https://zfcj.gz.gov.cn/",
+      "signalKeywords": ["公租房", "配售型保障性住房", "摇号", "选房", "认购"],
+      "typicalWindow": "5-7 days"
+    },
+    {
+      "id": "nj-housing",
+      "category": "public-housing",
+      "region": "南京",
+      "name": "南京市住房保障和房产局",
+      "homepageUrl": "https://fcj.nanjing.gov.cn/",
+      "signalKeywords": ["公租房", "保租房", "保障性住房", "配租", "配售"],
+      "typicalWindow": "5-7 days"
+    },
+    {
+      "id": "cd-housing",
+      "category": "public-housing",
+      "region": "成都",
+      "name": "成都市住房和城乡建设局",
+      "homepageUrl": "https://cdzj.chengdu.gov.cn/",
+      "signalKeywords": ["公租房", "保租房", "人才公寓", "配售", "选房"],
+      "typicalWindow": "3-7 days"
+    },
+    {
+      "id": "bj-rsj",
+      "category": "civil-service-recruit",
+      "region": "北京",
+      "name": "北京市人力资源和社会保障局",
+      "homepageUrl": "https://rsj.beijing.gov.cn/",
+      "signalKeywords": ["事业单位", "公开招聘", "递补", "资格复审", "拟聘"],
+      "typicalWindow": "24-48 hours (waitlist)"
+    },
+    {
+      "id": "sh-rsj",
+      "category": "civil-service-recruit",
+      "region": "上海",
+      "name": "上海市人力资源和社会保障局",
+      "homepageUrl": "https://rsj.sh.gov.cn/",
+      "signalKeywords": ["事业单位", "居转户", "人才引进", "公示", "递补"],
+      "typicalWindow": "5-7 business days"
+    },
+    {
+      "id": "sz-hrss",
+      "category": "civil-service-recruit",
+      "region": "深圳",
+      "name": "深圳市人力资源和社会保障局",
+      "homepageUrl": "https://hrss.sz.gov.cn/",
+      "signalKeywords": ["事业单位", "公开招聘", "递补", "资格复审", "补贴"],
+      "typicalWindow": "24-48 hours (waitlist)"
+    },
+    {
+      "id": "gd-rsks",
+      "category": "civil-service-recruit",
+      "region": "广东",
+      "name": "广东省人事考试网",
+      "homepageUrl": "https://rsks.gd.gov.cn/",
+      "signalKeywords": ["事业单位", "公务员", "资格审核", "递补", "调剂"],
+      "typicalWindow": "24-72 hours"
+    },
+    {
+      "id": "js-hrss",
+      "category": "civil-service-recruit",
+      "region": "江苏",
+      "name": "江苏省人力资源和社会保障厅",
+      "homepageUrl": "https://jshrss.jiangsu.gov.cn/",
+      "signalKeywords": ["省属事业单位", "公开招聘", "递补", "资格复审"],
+      "typicalWindow": "24-72 hours"
+    },
+    {
+      "id": "gz-rsj",
+      "category": "civil-service-recruit",
+      "region": "广州",
+      "name": "广州市人力资源和社会保障局",
+      "homepageUrl": "https://rsj.gz.gov.cn/",
+      "signalKeywords": ["事业单位", "公开招聘", "递补", "拟聘公示"],
+      "typicalWindow": "24-48 hours"
+    },
+    {
+      "id": "chsi-yz",
+      "category": "admissions",
+      "region": "全国",
+      "name": "中国研究生招生信息网（研招网）",
+      "homepageUrl": "https://yz.chsi.com.cn/",
+      "signalKeywords": ["调剂", "复试", "推免", "余额"],
+      "typicalWindow": "12-48 hours"
+    },
+    {
+      "id": "gd-eea",
+      "category": "admissions",
+      "region": "广东",
+      "name": "广东省教育考试院",
+      "homepageUrl": "https://eea.gd.gov.cn/",
+      "signalKeywords": ["征集志愿", "补录", "成考", "高考", "专升本"],
+      "typicalWindow": "24-48 hours"
+    },
+    {
+      "id": "zj-zs",
+      "category": "admissions",
+      "region": "浙江",
+      "name": "浙江省教育考试院",
+      "homepageUrl": "https://www.zjzs.net/",
+      "signalKeywords": ["征求志愿", "补录", "首考", "选考", "成考"],
+      "typicalWindow": "24-48 hours"
+    }
+  ]
+}

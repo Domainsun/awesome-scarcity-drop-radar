@@ -1,0 +1,2037 @@
+{
+  "source": "https://ttp.cbp.dhs.gov/schedulerapi/locations/",
+  "license": "MIT (derived from US CBP public data)",
+  "generatedAt": "2026-12-15T07:50:37.362Z",
+  "stats": {
+    "totalUniqueCenters": 144,
+    "globalEntryCenters": 135,
+    "nexusCenters": 18
+  },
+  "locations": [
+    {
+      "id": 5001,
+      "name": "Hidalgo Enrollment Center",
+      "shortName": "Hidalgo Enrollment Center",
+      "city": "Mission",
+      "state": "TX",
+      "countryCode": "US",
+      "postalCode": "78572",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Anzalduas International Bridge, 5911 S. STEWART ROAD"
+    },
+    {
+      "id": 5002,
+      "name": "Otay Mesa Enrollment Center",
+      "shortName": "Otay Mesa Enrollment Center",
+      "city": "San Diego",
+      "state": "CA",
+      "countryCode": "US",
+      "postalCode": "92154",
+      "tzData": "America/Los_Angeles",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "9725 Via De La Amistad"
+    },
+    {
+      "id": 5003,
+      "name": "Brownsville Enrollment Center",
+      "shortName": "Brownsville Enrollment Center",
+      "city": "Brownsville",
+      "state": "TX",
+      "countryCode": "US",
+      "postalCode": "78521",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "700 Amelia Earhart Dr, Brownsville, Texas, Brownsville South Padre Island International Airpo"
+    },
+    {
+      "id": 5004,
+      "name": "Laredo Enrollment Center",
+      "shortName": "Laredo Enrollment Center",
+      "city": "Laredo",
+      "state": "TX",
+      "countryCode": "US",
+      "postalCode": "780443130",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "400 San Eduardo Avenue"
+    },
+    {
+      "id": 5005,
+      "name": "Ysleta Enrollment Center",
+      "shortName": "Ysleta Enrollment Center",
+      "city": "El Paso",
+      "state": "TX",
+      "countryCode": "US",
+      "postalCode": "79907",
+      "tzData": "America/Denver",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "797 S. Zaragoza Rd. Bldg.  A"
+    },
+    {
+      "id": 5006,
+      "name": "Calexico Enrollment Center",
+      "shortName": "Calexico Enrollment Center",
+      "city": "Calexico",
+      "state": "CA",
+      "countryCode": "US",
+      "postalCode": "92231",
+      "tzData": "America/Los_Angeles",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1699 East Carr Road"
+    },
+    {
+      "id": 5007,
+      "name": "Nogales Enrollment Center",
+      "shortName": "Nogales Enrollment Center",
+      "city": "Nogales",
+      "state": "AZ",
+      "countryCode": "US",
+      "postalCode": "85621",
+      "tzData": "America/Phoenix",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "200 N Mariposa Road, Suite B700"
+    },
+    {
+      "id": 5020,
+      "name": "Blaine NEXUS and FAST Enrollment Center ",
+      "shortName": "Blaine NEXUS and FAST Enrollment Center ",
+      "city": "BLAINE",
+      "state": "WA",
+      "countryCode": "US",
+      "postalCode": "98230",
+      "tzData": "America/Los_Angeles",
+      "programs": [
+        "NEXUS"
+      ],
+      "address": "8115 Birch Bay Square St., Suite 104"
+    },
+    {
+      "id": 5021,
+      "name": "Champlain NEXUS, FAST and Global Entry",
+      "shortName": "Champlain NEXUS, FAST and Global Entry",
+      "city": "Champlain",
+      "state": "NY",
+      "countryCode": "US",
+      "postalCode": "12919",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry",
+        "NEXUS"
+      ],
+      "address": "237 West Service Road, NEXUS, FAST, and Global Entry Enrollment Center"
+    },
+    {
+      "id": 5022,
+      "name": "Buffalo-Ft. Erie EC",
+      "shortName": "Buffalo-Ft. Erie EC",
+      "city": "Ft Erie",
+      "state": "ON",
+      "countryCode": "CA",
+      "postalCode": "L2A3S6",
+      "tzData": "America/Toronto",
+      "programs": [
+        "NEXUS"
+      ],
+      "address": "10 Central Ave"
+    },
+    {
+      "id": 5023,
+      "name": "Detroit Enrollment Center",
+      "shortName": "Detroit Enrollment Center",
+      "city": "Detroit",
+      "state": "MI",
+      "countryCode": "US",
+      "postalCode": "48216",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "3033 Porter Street"
+    },
+    {
+      "id": 5024,
+      "name": "Port Huron Enrollment Center",
+      "shortName": "Port Huron Enrollment Center",
+      "city": "Port Huron",
+      "state": "MI",
+      "countryCode": "US",
+      "postalCode": "48060",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry",
+        "NEXUS"
+      ],
+      "address": "2321 Pine Grove Avenue"
+    },
+    {
+      "id": 5060,
+      "name": "Warroad Enrollment Center ",
+      "shortName": "Warroad Enrollment Center ",
+      "city": "Warroad",
+      "state": "MN",
+      "countryCode": "US",
+      "postalCode": "56763",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry",
+        "NEXUS"
+      ],
+      "address": "41059 Warroad Enrollment Center, State Hwy 313 N"
+    },
+    {
+      "id": 5080,
+      "name": "Sault Ste Marie EC",
+      "shortName": "Sault Ste Marie EC",
+      "city": "Sault Ste. Marie",
+      "state": "MI",
+      "countryCode": "US",
+      "postalCode": "49783",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry",
+        "NEXUS"
+      ],
+      "address": "900 W Portage Ave, 1st Floor"
+    },
+    {
+      "id": 5100,
+      "name": "Pembina Enrollment Center",
+      "shortName": "Pembina Enrollment Center",
+      "city": "Pembina",
+      "state": "ND",
+      "countryCode": "US",
+      "postalCode": "58271",
+      "tzData": "America/Chicago",
+      "programs": [
+        "NEXUS"
+      ],
+      "address": "10980 Interstate 29, Suite 2"
+    },
+    {
+      "id": 5101,
+      "name": "Houlton Enrollment Center",
+      "shortName": "Houlton Enrollment Center",
+      "city": "Houlton",
+      "state": "ME",
+      "countryCode": "US",
+      "postalCode": "04730",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry",
+        "NEXUS"
+      ],
+      "address": "27 Customs Loop"
+    },
+    {
+      "id": 5120,
+      "name": "Sweetgrass NEXUS and FAST",
+      "shortName": "Sweetgrass NEXUS and FAST",
+      "city": "Sweetgrass",
+      "state": "MT",
+      "countryCode": "US",
+      "postalCode": "59484",
+      "tzData": "America/Denver",
+      "programs": [
+        "NEXUS"
+      ],
+      "address": "Nexus Enrollment Center, 39825 Interstate 15"
+    },
+    {
+      "id": 5140,
+      "name": "JFK International Global Entry EC",
+      "shortName": "JFK International Global Entry EC",
+      "city": "Jamaica",
+      "state": "NY",
+      "countryCode": "US",
+      "postalCode": "11430",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "JFK International Airport, Terminal 4, First Floor (Arrivals Level)"
+    },
+    {
+      "id": 5141,
+      "name": "Houston Intercontinental",
+      "shortName": "Houston Intercontinental",
+      "city": "Houston",
+      "state": "TX",
+      "countryCode": "US",
+      "postalCode": "77032",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "3870 North Terminal Road, Terminal E"
+    },
+    {
+      "id": 5142,
+      "name": "Washington Dulles International Global Entry EC",
+      "shortName": "Washington Dulles International Global Entry EC",
+      "city": "Sterling",
+      "state": "VA",
+      "countryCode": "US",
+      "postalCode": "20166",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1 Saarinen Circle, Main Terminal, Lower Level, near arrivals door 1"
+    },
+    {
+      "id": 5160,
+      "name": "International Falls EC",
+      "shortName": "International Falls EC",
+      "city": "International Falls",
+      "state": "MN",
+      "countryCode": "US",
+      "postalCode": "56649",
+      "tzData": "America/Chicago",
+      "programs": [
+        "NEXUS"
+      ],
+      "address": "3214 2nd Ave E"
+    },
+    {
+      "id": 5161,
+      "name": "Niagara Falls EC",
+      "shortName": "Niagara Falls EC",
+      "city": "Niagara Falls",
+      "state": "NY",
+      "countryCode": "US",
+      "postalCode": "14305",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry",
+        "NEXUS"
+      ],
+      "address": "2250 Whirlpool St"
+    },
+    {
+      "id": 5180,
+      "name": "Los Angeles International Global Entry EC",
+      "shortName": "Los Angeles International Global Entry EC",
+      "city": "LOS ANGELES",
+      "state": "CA",
+      "countryCode": "US",
+      "postalCode": "90045",
+      "tzData": "America/Los_Angeles",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "11099 S LA CIENEGA BLVD, SUITE 205"
+    },
+    {
+      "id": 5181,
+      "name": "Miami International Global Entry EC",
+      "shortName": "Miami International Global Entry EC",
+      "city": "Miami",
+      "state": "FL",
+      "countryCode": "US",
+      "postalCode": "33126",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "2100 NW 42nd Ave, Miami International Airport, Concourse \"J\""
+    },
+    {
+      "id": 5182,
+      "name": "Atlanta International Global Entry EC",
+      "shortName": "Atlanta International Global Entry EC",
+      "city": "Atlanta",
+      "state": "GA",
+      "countryCode": "US",
+      "postalCode": "30320",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "2600 Maynard H. Jackson Jr. Int'l Terminal, Maynard H. Jackson Jr. Blvd."
+    },
+    {
+      "id": 5183,
+      "name": "Chicago O'Hare Global Entry Enrollment Center",
+      "shortName": "Chicago O'Hare Global Entry Enrollment Center",
+      "city": "Chicago",
+      "state": "IL",
+      "countryCode": "US",
+      "postalCode": "60666",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "10000 West O'Hare Drive, Terminal 5, Lower Level (Arrivals Floor)"
+    },
+    {
+      "id": 5223,
+      "name": "Derby Line Enrollment Center",
+      "shortName": "Derby Line Enrollment Center",
+      "city": "Derby Line",
+      "state": "VT",
+      "countryCode": "US",
+      "postalCode": "05830",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry",
+        "NEXUS"
+      ],
+      "address": "107 I-91 South"
+    },
+    {
+      "id": 5228,
+      "name": "Buffalo-Ft. Erie EC (Alternate)",
+      "shortName": "Buffalo-Ft. Erie EC (Alternate)",
+      "city": "Ft Erie",
+      "state": "ON",
+      "countryCode": "CA",
+      "postalCode": "L2A3S6",
+      "tzData": "America/Toronto",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "10 Central Ave"
+    },
+    {
+      "id": 5300,
+      "name": "Dallas-Fort Worth Intl Airport Global Entry",
+      "shortName": "Dallas-Fort Worth Intl Airport Global Entry",
+      "city": "DFW Airport",
+      "state": "TX",
+      "countryCode": "US",
+      "postalCode": "75261",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "DFW International Airport - Terminal D, First Floor, Gate D22-23"
+    },
+    {
+      "id": 5320,
+      "name": "Detroit Metro Airport Global Entry",
+      "shortName": "Detroit Metro Airport Global Entry",
+      "city": "Detroit",
+      "state": "MI",
+      "countryCode": "US",
+      "postalCode": "48242",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Detroit Evans Terminal, 601 Rogell Dr., Suite 1271"
+    },
+    {
+      "id": 5340,
+      "name": "Honolulu Enrollment Center",
+      "shortName": "Honolulu Enrollment Center",
+      "city": "Honolulu",
+      "state": "HI",
+      "countryCode": "US",
+      "postalCode": "96819",
+      "tzData": "Pacific/Honolulu",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "300 Rodgers Blvd"
+    },
+    {
+      "id": 5360,
+      "name": "Las Vegas Enrollment Center",
+      "shortName": "Las Vegas Enrollment Center",
+      "city": "Las Vegas",
+      "state": "NV",
+      "countryCode": "US",
+      "postalCode": "89119",
+      "tzData": "America/Los_Angeles",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "5757 Wayne Newton Blvd Terminal 3"
+    },
+    {
+      "id": 5380,
+      "name": "Orlando Global Entry Enrollment Center",
+      "shortName": "Orlando Global Entry Enrollment Center",
+      "city": "Orlando",
+      "state": "FL",
+      "countryCode": "US",
+      "postalCode": "32827",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "10200 Jeff Fuqua Blvd. South Orlando, FL 32827"
+    },
+    {
+      "id": 5400,
+      "name": "San Juan Global Entry Enrollment Center",
+      "shortName": "San Juan Global Entry Enrollment Center",
+      "city": "Carolina",
+      "state": "PR",
+      "countryCode": "US",
+      "postalCode": "00983",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Luis Muñoz Marin International Airport (SJU), Indoor Patio (La Placita de Aerostar)"
+    },
+    {
+      "id": 5420,
+      "name": "Sea-Tac International Airport Global Entry EC",
+      "shortName": "Sea-Tac International Airport Global Entry EC",
+      "city": "SeaTac",
+      "state": "WA",
+      "countryCode": "US",
+      "postalCode": "98158",
+      "tzData": "America/Los_Angeles",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "17801 International Blvd, SeaTac, WA 98158, US Customs and Border Protection"
+    },
+    {
+      "id": 5441,
+      "name": "Boston-Logan Global Entry Enrollment Center",
+      "shortName": "Boston-Logan Global Entry Enrollment Center",
+      "city": "East Boston",
+      "state": "MA",
+      "countryCode": "US",
+      "postalCode": "02128",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Logan International Airport, Terminal E"
+    },
+    {
+      "id": 5443,
+      "name": "Fort Lauderdale Global Entry Enrollment Center",
+      "shortName": "Fort Lauderdale Global Entry Enrollment Center",
+      "city": "Ft Lauderdale",
+      "state": "FL",
+      "countryCode": "US",
+      "postalCode": "33316",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1800 Eller Drive"
+    },
+    {
+      "id": 5444,
+      "name": "Newark Global Entry Enrollment Center",
+      "shortName": "Newark Global Entry Enrollment Center",
+      "city": "Newark ",
+      "state": "NJ",
+      "countryCode": "US",
+      "postalCode": "07114",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Newark Liberty International Airport, Terminal B - Level 1 Entrance Area"
+    },
+    {
+      "id": 5445,
+      "name": "Philadelphia Global Entry Enrollment Center",
+      "shortName": "Philadelphia Global Entry Enrollment Center",
+      "city": "PHILADELPHIA",
+      "state": "PA",
+      "countryCode": "US",
+      "postalCode": "19153",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "PHILADELPHIA INTL AIRPORT, TERMINAL A WEST, 3RD FLOOR"
+    },
+    {
+      "id": 5446,
+      "name": "SF Enrollment Center",
+      "shortName": "SF Enrollment Center",
+      "city": "San Francisco",
+      "state": "CA",
+      "countryCode": "US",
+      "postalCode": "94128",
+      "tzData": "America/Los_Angeles",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "SFO International Airport, International Terminal Second Floor"
+    },
+    {
+      "id": 5460,
+      "name": "San Luis Enrollment Center",
+      "shortName": "San Luis Enrollment Center",
+      "city": "San Luis",
+      "state": "AZ",
+      "countryCode": "US",
+      "postalCode": "85349",
+      "tzData": "America/Phoenix",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1375 South Avenue E, SLU II Global Enrollment Center"
+    },
+    {
+      "id": 5500,
+      "name": "Calais Enrollment Center",
+      "shortName": "Calais Enrollment Center",
+      "city": "Calais",
+      "state": "ME",
+      "countryCode": "US",
+      "postalCode": "04619",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry",
+        "NEXUS"
+      ],
+      "address": "3 Customs Street"
+    },
+    {
+      "id": 5520,
+      "name": "Lansdowne ",
+      "shortName": "Lansdowne ",
+      "city": "Alexandria Bay",
+      "state": "NY",
+      "countryCode": "US",
+      "postalCode": "13607",
+      "tzData": "America/Toronto",
+      "programs": [
+        "Global Entry",
+        "NEXUS"
+      ],
+      "address": "See Directions"
+    },
+    {
+      "id": 6480,
+      "name": "Bowling Green",
+      "shortName": "Bowling Green",
+      "city": "NEW YORK",
+      "state": "NY",
+      "countryCode": "US",
+      "postalCode": "10004",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1 BOWLING GREEN"
+    },
+    {
+      "id": 6840,
+      "name": "Minneapolis - St. Paul Airport",
+      "shortName": "Minneapolis - St. Paul Airport",
+      "city": "St. Paul",
+      "state": "MN",
+      "countryCode": "US",
+      "postalCode": "55111",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "4300 Glumack Drive"
+    },
+    {
+      "id": 6940,
+      "name": "Denver International Airport",
+      "shortName": "Denver International Airport",
+      "city": "Denver",
+      "state": "CO",
+      "countryCode": "US",
+      "postalCode": "80249",
+      "tzData": "America/Denver",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "8400 Denver International Airport, Pena Boulevard"
+    },
+    {
+      "id": 7160,
+      "name": "Phoenix Sky Harbor Global Entry Enrollment Center",
+      "shortName": "Phoenix Sky Harbor Global Entry Enrollment Center",
+      "city": "Phoenix",
+      "state": "AZ",
+      "countryCode": "US",
+      "postalCode": "85034",
+      "tzData": "America/Phoenix",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "3400 E Sky Harbor Blvd, Terminal 4, CBP-Global Enrollment Center"
+    },
+    {
+      "id": 7480,
+      "name": "Houston Hobby Airport Enrollment Center",
+      "shortName": "Houston Hobby Airport Enrollment Center",
+      "city": "Houston",
+      "state": "TX",
+      "countryCode": "US",
+      "postalCode": "77061",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "7800 Airport Blvd"
+    },
+    {
+      "id": 7520,
+      "name": "San Antonio International Airport",
+      "shortName": "San Antonio International Airport",
+      "city": "San Antonio",
+      "state": "TX",
+      "countryCode": "US",
+      "postalCode": "78216",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "9800 Airport Boulevard, Suite 1101"
+    },
+    {
+      "id": 7540,
+      "name": "Anchorage Enrollment Center",
+      "shortName": "Anchorage Enrollment Center",
+      "city": "Anchorage ",
+      "state": "AK",
+      "countryCode": "US",
+      "postalCode": "99502",
+      "tzData": "America/Anchorage",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Ted Stevens International Airport, 4600 Postmark Drive, RM NA 207"
+    },
+    {
+      "id": 7600,
+      "name": "Salt Lake City International Airport",
+      "shortName": "Salt Lake City International Airport",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "countryCode": "US",
+      "postalCode": "84116",
+      "tzData": "America/Denver",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "3920 West Terminal Dr. #TCBP-1-060.2"
+    },
+    {
+      "id": 7680,
+      "name": "Cincinnati Enrollment Center",
+      "shortName": "Cincinnati Enrollment Center",
+      "city": "Erlanger",
+      "state": "KY",
+      "countryCode": "US",
+      "postalCode": "41018",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "4243 Olympic Blvd. Suite. 210"
+    },
+    {
+      "id": 7740,
+      "name": "Milwaukee Enrollment Center",
+      "shortName": "Milwaukee Enrollment Center",
+      "city": "Milwaukee",
+      "state": "WI",
+      "countryCode": "US",
+      "postalCode": "53207",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "4915 S Howell Avenue, 2nd Floor"
+    },
+    {
+      "id": 7820,
+      "name": "Austin-Bergstrom International Airport",
+      "shortName": "Austin-Bergstrom International Airport",
+      "city": "Austin",
+      "state": "TX",
+      "countryCode": "US",
+      "postalCode": "78719",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "3600 Presidential Blvd., Austin-Bergstrom International Airport"
+    },
+    {
+      "id": 7940,
+      "name": "BWI Airport",
+      "shortName": "BWI Airport",
+      "city": "Linthicum",
+      "state": "MD",
+      "countryCode": "US",
+      "postalCode": "21240",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Baltimore Washington Thurgood Marshall I, Lower Level Door 18- Outer Street sign number 59"
+    },
+    {
+      "id": 7960,
+      "name": "Portland, OR Enrollment Center",
+      "shortName": "Portland, OR Enrollment Center",
+      "city": "Portland",
+      "state": "OR",
+      "countryCode": "US",
+      "postalCode": "97220",
+      "tzData": "America/Los_Angeles",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "8337 NE Alderwood Rd , U.S. Customs and Border Protection Area Port"
+    },
+    {
+      "id": 8020,
+      "name": "Tampa Enrollment Center",
+      "shortName": "Tampa Enrollment Center",
+      "city": "Tampa",
+      "state": "FL",
+      "countryCode": "US",
+      "postalCode": "33607",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Tampa International Airport, 4100 George J Bean Pkwy"
+    },
+    {
+      "id": 8040,
+      "name": "Albuquerque Enrollment Center",
+      "shortName": "Albuquerque Enrollment Center",
+      "city": "Albuquerque",
+      "state": "NM",
+      "countryCode": "US",
+      "postalCode": "87106",
+      "tzData": "America/Denver",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Albuquerque International Sunport, 2200 Sunport Blvd SE"
+    },
+    {
+      "id": 8100,
+      "name": "Douglas Enrollment Center",
+      "shortName": "Douglas Enrollment Center",
+      "city": "Douglas",
+      "state": "AZ",
+      "countryCode": "US",
+      "postalCode": "85607",
+      "tzData": "America/Phoenix",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1 Pan American Aveue (Cargo Facility)"
+    },
+    {
+      "id": 8120,
+      "name": "Ronald Reagan BLD",
+      "shortName": "Ronald Reagan BLD",
+      "city": "Washington",
+      "state": "DC",
+      "countryCode": "US",
+      "postalCode": "20229",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1300 Pennsylvania Avenue NW"
+    },
+    {
+      "id": 9040,
+      "name": "Singapore, U.S. Embassy",
+      "shortName": "Singapore, U.S. Embassy",
+      "city": "Singapore",
+      "state": "",
+      "countryCode": "SG",
+      "postalCode": "258508",
+      "tzData": "Asia/Singapore",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "U.S. Embassy , 27 Napier Road"
+    },
+    {
+      "id": 9101,
+      "name": "Grand Portage GE EC",
+      "shortName": "Grand Portage GE EC",
+      "city": "Grand Portage",
+      "state": "MN",
+      "countryCode": "US",
+      "postalCode": "55605",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "9403 E Highway 61"
+    },
+    {
+      "id": 9140,
+      "name": "Guam International Airport",
+      "shortName": "Guam International Airport",
+      "city": "Tamuning",
+      "state": "GU",
+      "countryCode": "US",
+      "postalCode": "96913",
+      "tzData": "Pacific/Guam",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "355 Chalan PasaHeru, Suite B 224-B"
+    },
+    {
+      "id": 9180,
+      "name": "Cleveland U.S. Customs and Border Protection",
+      "shortName": "Cleveland U.S. Customs and Border Protection",
+      "city": "Middleburg Heights",
+      "state": "OH",
+      "countryCode": "US",
+      "postalCode": "44130",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Customs & Border Protection, 6747 Engle Road"
+    },
+    {
+      "id": 9200,
+      "name": "Pittsburgh International Airport",
+      "shortName": "Pittsburgh International Airport",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "countryCode": "US",
+      "postalCode": "15231",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1000 Airport Boulevard, Ticketing Level"
+    },
+    {
+      "id": 9240,
+      "name": "Tucson Enrollment Center",
+      "shortName": "Tucson Enrollment Center",
+      "city": "Tucson",
+      "state": "AZ",
+      "countryCode": "US",
+      "postalCode": "85756",
+      "tzData": "America/Phoenix",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "7081 S. Plumer Avenue"
+    },
+    {
+      "id": 9260,
+      "name": "West Palm Beach Enrollment Center",
+      "shortName": "West Palm Beach Enrollment Center",
+      "city": "Riviera Beach",
+      "state": "FL",
+      "countryCode": "US",
+      "postalCode": "33404",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "West Palm Beach Enrollment Center, 1 East 11th Street, Third Floor"
+    },
+    {
+      "id": 9740,
+      "name": "New Orleans Enrollment Center",
+      "shortName": "New Orleans Enrollment Center",
+      "city": "Kenner",
+      "state": "LA",
+      "countryCode": "US",
+      "postalCode": "70062",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1 Terminal Drive"
+    },
+    {
+      "id": 10260,
+      "name": "Nashville Enrollment Center",
+      "shortName": "Nashville Enrollment Center",
+      "city": "Nashville",
+      "state": "TN",
+      "countryCode": "US",
+      "postalCode": "37214",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Airport Terminal"
+    },
+    {
+      "id": 11001,
+      "name": "Rockford-Chicago International Airport",
+      "shortName": "Rockford-Chicago International Airport",
+      "city": "Rockford",
+      "state": "IL",
+      "countryCode": "US",
+      "postalCode": "61109",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "50 Airport Drive, Chicago Rockford International Airport"
+    },
+    {
+      "id": 11002,
+      "name": "Peoria International Airport",
+      "shortName": "Peoria International Airport",
+      "city": "Peoria",
+      "state": "IL",
+      "countryCode": "US",
+      "postalCode": "61607",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "6100 W. Everett M. Dirksen Parkway, International Terminal"
+    },
+    {
+      "id": 11841,
+      "name": "Port Clinton, Ohio Enrollment Center",
+      "shortName": "Port Clinton, Ohio Enrollment Center",
+      "city": "Port Clinton",
+      "state": "OH",
+      "countryCode": "US",
+      "postalCode": "43452",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "709 S.E. Catawba Road"
+    },
+    {
+      "id": 11981,
+      "name": "Chicago Field Office Global Entry Enrollment Ctr",
+      "shortName": "Chicago Field Office Global Entry Enrollment Ctr",
+      "city": "Chicago",
+      "state": "IL",
+      "countryCode": "US",
+      "postalCode": "60607",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "610 S. Canal Street, 6th Floor"
+    },
+    {
+      "id": 12021,
+      "name": "St. Louis Enrollment Center",
+      "shortName": "St. Louis Enrollment Center",
+      "city": "ST. LOUIS",
+      "state": "MO",
+      "countryCode": "US",
+      "postalCode": "63134",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "4349 WOODSON RD,"
+    },
+    {
+      "id": 12161,
+      "name": "Boise Enrollment Center",
+      "shortName": "Boise Enrollment Center",
+      "city": "Boise",
+      "state": "ID",
+      "countryCode": "US",
+      "postalCode": "83705",
+      "tzData": "America/Denver",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "4655 S Enterprise Street"
+    },
+    {
+      "id": 12781,
+      "name": "Kansas City Enrollment Center",
+      "shortName": "Kansas City Enrollment Center",
+      "city": "Kansas City",
+      "state": "MO",
+      "countryCode": "US",
+      "postalCode": "64153",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1 Kansas City Boulevard Suite 30, Arrivals Level"
+    },
+    {
+      "id": 13321,
+      "name": "Blaine Global Entry Enrollment Center",
+      "shortName": "Blaine Global Entry Enrollment Center",
+      "city": "Blaine",
+      "state": "WA",
+      "countryCode": "US",
+      "postalCode": "98230",
+      "tzData": "America/Los_Angeles",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "8115 Birch Bay Square St., Suite 104"
+    },
+    {
+      "id": 13621,
+      "name": "Memphis International Airport Global EC Office",
+      "shortName": "Memphis International Airport Global EC Office",
+      "city": "Memphis",
+      "state": "TN",
+      "countryCode": "US",
+      "postalCode": "38116",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "2491 Winchester Suite 230"
+    },
+    {
+      "id": 14181,
+      "name": "International Falls Global Entry Enrollment Center",
+      "shortName": "International Falls Global Entry Enrollment Center",
+      "city": "International Falls",
+      "state": "MN",
+      "countryCode": "US",
+      "postalCode": "56649",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "3214 2nd Ave E"
+    },
+    {
+      "id": 14321,
+      "name": "Charlotte-Douglas Airport",
+      "shortName": "Charlotte-Douglas Airport",
+      "city": "Charlotte",
+      "state": "NC",
+      "countryCode": "US",
+      "postalCode": "28208",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Charlotte-Douglas International Airport, 5501 Josh Birmingham Parkway"
+    },
+    {
+      "id": 14381,
+      "name": "Fairbanks Enrollment Center",
+      "shortName": "Fairbanks Enrollment Center",
+      "city": "Fairbanks",
+      "state": "AK",
+      "countryCode": "US",
+      "postalCode": "99709",
+      "tzData": "America/Anchorage",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "6450 Airport Way - Suite 13, Room 1320A"
+    },
+    {
+      "id": 14481,
+      "name": "Gulfport-Biloxi Global Entry Enrollment Center",
+      "shortName": "Gulfport-Biloxi Global Entry Enrollment Center",
+      "city": "Gulfport",
+      "state": "MS",
+      "countryCode": "US",
+      "postalCode": "39503",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Gulfport-Biloxi International Airport , 14035 Airport Road,  2nd Floor (Main Terminal)"
+    },
+    {
+      "id": 14681,
+      "name": "Hartford, CT Enrollment Center",
+      "shortName": "Hartford, CT Enrollment Center",
+      "city": "Windsor Locks",
+      "state": "CT",
+      "countryCode": "US",
+      "postalCode": "06096",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "International Arrivals Building/ Terminal B, Bradley Airport"
+    },
+    {
+      "id": 14981,
+      "name": "Richmond, VA Enrollment Center",
+      "shortName": "Richmond, VA Enrollment Center",
+      "city": "Richmond",
+      "state": "VA",
+      "countryCode": "US",
+      "postalCode": "23250",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "5707 Huntsman Road, Suite 104, Ivor Massey Building"
+    },
+    {
+      "id": 15221,
+      "name": "Pembina Global Entry Enrollment Center",
+      "shortName": "Pembina Global Entry Enrollment Center",
+      "city": "Pembina",
+      "state": "ND",
+      "countryCode": "US",
+      "postalCode": "58271",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "10980 Interstate 29 N"
+    },
+    {
+      "id": 16226,
+      "name": "Eagle Pass Enrollment Center",
+      "shortName": "Eagle Pass Enrollment Center",
+      "city": "Eagle Pass",
+      "state": "TX",
+      "countryCode": "US",
+      "postalCode": "78852",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "160 E. Garrison St."
+    },
+    {
+      "id": 16242,
+      "name": "Dayton Enrollment Center",
+      "shortName": "Dayton Enrollment Center",
+      "city": "Vandalia",
+      "state": "OH",
+      "countryCode": "US",
+      "postalCode": "45377",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "3800 Wright Drive"
+    },
+    {
+      "id": 16248,
+      "name": "Treasure Coast Intl. Airport",
+      "shortName": "Treasure Coast Intl. Airport",
+      "city": "Fort Pierce",
+      "state": "FL",
+      "countryCode": "US",
+      "postalCode": "34946",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "2990 Curtis King Blvd, RM 122"
+    },
+    {
+      "id": 16251,
+      "name": "Sweetgrass Global Entry",
+      "shortName": "Sweetgrass Global Entry",
+      "city": "Sweetgrass",
+      "state": "MT",
+      "countryCode": "US",
+      "postalCode": "59484",
+      "tzData": "America/Denver",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Nexus Enrollment Center, 39825 Interstate 15"
+    },
+    {
+      "id": 16271,
+      "name": "Tri-Cities Enrollment Center",
+      "shortName": "Tri-Cities Enrollment Center",
+      "city": "Blountville",
+      "state": "TN",
+      "countryCode": "US",
+      "postalCode": "37617",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Tri-Cities Airport, 2525 TN-75"
+    },
+    {
+      "id": 16277,
+      "name": "Huntsville Enrollment Center",
+      "shortName": "Huntsville Enrollment Center",
+      "city": "Huntsville",
+      "state": "AL",
+      "countryCode": "US",
+      "postalCode": "35824",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Huntsville International Airport, 1000 Glenn Hearn Blvd SW (Airport)"
+    },
+    {
+      "id": 16278,
+      "name": "South Bend Int'l Airport",
+      "shortName": "South Bend Int'l Airport",
+      "city": "South Bend",
+      "state": "IN",
+      "countryCode": "US",
+      "postalCode": "46628",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "South Bend International Airport, 4501 Progress Drive"
+    },
+    {
+      "id": 16282,
+      "name": "Mobile Enrollment Center",
+      "shortName": "Mobile Enrollment Center",
+      "city": "Mobile",
+      "state": "AL",
+      "countryCode": "US",
+      "postalCode": "36608",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "8400 Airport Blvd"
+    },
+    {
+      "id": 16460,
+      "name": "Del Rio Enrollment Center",
+      "shortName": "Del Rio Enrollment Center",
+      "city": " Del Rio",
+      "state": "TX",
+      "countryCode": "US",
+      "postalCode": "78840",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "3140 Spur 239"
+    },
+    {
+      "id": 16461,
+      "name": "Des Moines GE Enrollment Center",
+      "shortName": "Des Moines GE Enrollment Center",
+      "city": "Des Moines",
+      "state": "IA",
+      "countryCode": "US",
+      "postalCode": "50321",
+      "tzData": "America/North_Dakota/New_Salem",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "6100 Fleur Drive"
+    },
+    {
+      "id": 16463,
+      "name": "Springfield – Branson National Airport, MO",
+      "shortName": "Springfield – Branson National Airport, MO",
+      "city": "Springfield",
+      "state": "MO",
+      "countryCode": "US",
+      "postalCode": "65802",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "2300 N Airport Blvd"
+    },
+    {
+      "id": 16467,
+      "name": "OMA-Eppley Airfield",
+      "shortName": "OMA-Eppley Airfield",
+      "city": "Omaha",
+      "state": "NE",
+      "countryCode": "US",
+      "postalCode": "68110",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "3737A Orville Plaza"
+    },
+    {
+      "id": 16475,
+      "name": "Bozeman Airport",
+      "shortName": "Bozeman Airport",
+      "city": "Belgrade",
+      "state": "MT",
+      "countryCode": "US",
+      "postalCode": "59714",
+      "tzData": "America/Boise",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "550 Wings Way"
+    },
+    {
+      "id": 16488,
+      "name": "Missoula Global Entry Event",
+      "shortName": "Missoula Global Entry Event",
+      "city": "Missoula",
+      "state": "MT",
+      "countryCode": "US",
+      "postalCode": "59808",
+      "tzData": "America/Phoenix",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "5225 U.S. HIGWAY 10W"
+    },
+    {
+      "id": 16511,
+      "name": "Detroit Enrollment Center",
+      "shortName": "Detroit Enrollment Center",
+      "city": "Detroit",
+      "state": "MI",
+      "countryCode": "US",
+      "postalCode": "48216",
+      "tzData": "America/New_York",
+      "programs": [
+        "NEXUS"
+      ],
+      "address": "3033 Porter Street"
+    },
+    {
+      "id": 16519,
+      "name": "Champlain Global Entry - Remote",
+      "shortName": "Champlain Global Entry - Remote",
+      "city": "Champlain",
+      "state": "NY",
+      "countryCode": "US",
+      "postalCode": "12919",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "237 West Service Road,  Global Entry Only"
+    },
+    {
+      "id": 16546,
+      "name": "Ogdensburg Enrollment Center",
+      "shortName": "Ogdensburg Enrollment Center",
+      "city": "Ogdensburg",
+      "state": "NY",
+      "countryCode": "US",
+      "postalCode": "13669",
+      "tzData": "America/New_York",
+      "programs": [
+        "NEXUS"
+      ],
+      "address": "104 Bridge Approach Road"
+    },
+    {
+      "id": 16547,
+      "name": "San Diego Airport",
+      "shortName": "San Diego Airport",
+      "city": "San Diego ",
+      "state": "CA",
+      "countryCode": "US",
+      "postalCode": "92101",
+      "tzData": "America/Los_Angeles",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "3835 North Harbor Dr, Terminal 2 West"
+    },
+    {
+      "id": 16555,
+      "name": "Norfolk Enrollment Center",
+      "shortName": "Norfolk Enrollment Center",
+      "city": "Norfolk",
+      "state": "VA",
+      "countryCode": "US",
+      "postalCode": "23518",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Norfolk International Airport, 2220 Norview Avenue"
+    },
+    {
+      "id": 16586,
+      "name": "Atlantic City  GE Event",
+      "shortName": "Atlantic City  GE Event",
+      "city": "Egg Harbor Township",
+      "state": "NJ",
+      "countryCode": "US",
+      "postalCode": "08234",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "101 Atlantic City International Airport"
+    },
+    {
+      "id": 16610,
+      "name": "Wilmington,DE EC",
+      "shortName": "Wilmington,DE EC",
+      "city": "New Castle",
+      "state": "DE",
+      "countryCode": "US",
+      "postalCode": "19720",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "908 Churchmans Road Ext, #C"
+    },
+    {
+      "id": 16611,
+      "name": "Harrisburg, PA EC",
+      "shortName": "Harrisburg, PA EC",
+      "city": "Mechanicsburg",
+      "state": "PA",
+      "countryCode": "US",
+      "postalCode": "17055",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1215 Manor Drive, Suite 301"
+    },
+    {
+      "id": 16656,
+      "name": "DETROIT NEXUS/FAST",
+      "shortName": "DETROIT NEXUS/FAST",
+      "city": "DETROIT",
+      "state": "MI",
+      "countryCode": "US",
+      "postalCode": "48216",
+      "tzData": "America/New_York",
+      "programs": [
+        "NEXUS"
+      ],
+      "address": "3033 Porter Street"
+    },
+    {
+      "id": 16657,
+      "name": "Chicago Mobile Event",
+      "shortName": "Chicago Mobile Event",
+      "city": "CHICAGO",
+      "state": "IL",
+      "countryCode": "US",
+      "postalCode": "60666",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1"
+    },
+    {
+      "id": 16661,
+      "name": "Miami Seaport",
+      "shortName": "Miami Seaport",
+      "city": "Miami",
+      "state": "FL",
+      "countryCode": "US",
+      "postalCode": "33132",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1435 North Cruise Blvd\t\t\t, Cruise Terminal D"
+    },
+    {
+      "id": 16672,
+      "name": "Moline-Quad Cities",
+      "shortName": "Moline-Quad Cities",
+      "city": "Moline",
+      "state": "IL",
+      "countryCode": "US",
+      "postalCode": "61265",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "3300 69th avenue"
+    },
+    {
+      "id": 16674,
+      "name": "Ontario Airport (California)",
+      "shortName": "Ontario Airport (California)",
+      "city": "Ontario ",
+      "state": "CA",
+      "countryCode": "US",
+      "postalCode": "91761",
+      "tzData": "America/Los_Angeles",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "2222 International Way, International Terminal"
+    },
+    {
+      "id": 16683,
+      "name": "Fargo Satellite Enrollment Center",
+      "shortName": "Fargo Satellite Enrollment Center",
+      "city": "Fargo",
+      "state": "ND",
+      "countryCode": "US",
+      "postalCode": "58102",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "3803 20th Street North"
+    },
+    {
+      "id": 16699,
+      "name": "Port Huron Enrollment Center - RI",
+      "shortName": "Port Huron Enrollment Center - RI",
+      "city": "FO",
+      "state": "MI",
+      "countryCode": "US",
+      "postalCode": "48226",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "-"
+    },
+    {
+      "id": 16709,
+      "name": "Special Event - North Caldwell, NJ",
+      "shortName": "Special Event - North Caldwell, NJ",
+      "city": "North Caldwell",
+      "state": "NJ",
+      "countryCode": "US",
+      "postalCode": "07006",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "131 Gould Ave"
+    },
+    {
+      "id": 16711,
+      "name": "Niagara Falls GE Only",
+      "shortName": "Niagara Falls GE Only",
+      "city": "Niagara Falls",
+      "state": "NY",
+      "countryCode": "US",
+      "postalCode": "14305",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "2250 Whirlpool St"
+    },
+    {
+      "id": 16712,
+      "name": "Niagara Falls Nexus Only",
+      "shortName": "Niagara Falls Nexus Only",
+      "city": "Niagara Falls",
+      "state": "NY",
+      "countryCode": "US",
+      "postalCode": "14305",
+      "tzData": "America/New_York",
+      "programs": [
+        "NEXUS"
+      ],
+      "address": "2250 Whirlpool St"
+    },
+    {
+      "id": 16717,
+      "name": "San Juan Seaport",
+      "shortName": "San Juan Seaport",
+      "city": "San Juan",
+      "state": "PR",
+      "countryCode": "US",
+      "postalCode": "00901",
+      "tzData": "America/Puerto_Rico",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "#1 La Puntilla Street"
+    },
+    {
+      "id": 16723,
+      "name": "Shreveport Regional Airport",
+      "shortName": "Shreveport Regional Airport",
+      "city": "Shreveport",
+      "state": "LA",
+      "countryCode": "US",
+      "postalCode": "71101",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "5103 Hollywood Ave"
+    },
+    {
+      "id": 16734,
+      "name": "Blue Grass Airport 2024",
+      "shortName": "Blue Grass Airport 2024",
+      "city": "Lexington",
+      "state": "KY",
+      "countryCode": "US",
+      "postalCode": "40510",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "4000 Terminal Drive"
+    },
+    {
+      "id": 16748,
+      "name": "Special Event - Republic Airport - Farmingdale",
+      "shortName": "Special Event - Republic Airport - Farmingdale",
+      "city": "Farmingdale",
+      "state": "NY",
+      "countryCode": "US",
+      "postalCode": "11735",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "7150 Republic Airport Ave"
+    },
+    {
+      "id": 16759,
+      "name": "Alexandria Bay, NY Port",
+      "shortName": "Alexandria Bay, NY Port",
+      "city": "Alexandria Bay",
+      "state": "NY",
+      "countryCode": "US",
+      "postalCode": "13607",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "46735 I-81"
+    },
+    {
+      "id": 16771,
+      "name": "Ogdensburg EC - GE Only",
+      "shortName": "Ogdensburg EC - GE Only",
+      "city": "Ogdensburg",
+      "state": "NY",
+      "countryCode": "US",
+      "postalCode": "13669",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "104 Bridge Approach Road"
+    },
+    {
+      "id": 16781,
+      "name": "Wichita Airport Satellite EC",
+      "shortName": "Wichita Airport Satellite EC",
+      "city": "Wichita",
+      "state": "KS",
+      "countryCode": "US",
+      "postalCode": "67209",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "2277 Eisenhower Airport Parkway, Main Terminal Mezzanine level"
+    },
+    {
+      "id": 16793,
+      "name": "Houston Field Office GEEC",
+      "shortName": "Houston Field Office GEEC",
+      "city": "Houston",
+      "state": "TX",
+      "countryCode": "US",
+      "postalCode": "77019",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "2323 S. Shepherd Drive"
+    },
+    {
+      "id": 16809,
+      "name": "St. Thomas Cyril E. King EC",
+      "shortName": "St. Thomas Cyril E. King EC",
+      "city": "St. Thomas",
+      "state": "VI",
+      "countryCode": "US",
+      "postalCode": "00802",
+      "tzData": "America/St_Thomas",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Lindbergh Bay"
+    },
+    {
+      "id": 16837,
+      "name": "Warwick RI Enrollment Center",
+      "shortName": "Warwick RI Enrollment Center",
+      "city": "Warwick",
+      "state": "RI",
+      "countryCode": "US",
+      "postalCode": "02886",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "300 Jefferson Blvd, Suite 104"
+    },
+    {
+      "id": 16848,
+      "name": "Nashville GE 0122025",
+      "shortName": "Nashville GE 0122025",
+      "city": "Nashville",
+      "state": "TN",
+      "countryCode": "US",
+      "postalCode": "37214",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Nashville Airport, 1 Terminal Dr. Lower level"
+    },
+    {
+      "id": 16857,
+      "name": "Charleston Enrollment Center",
+      "shortName": "Charleston Enrollment Center",
+      "city": "North Charleston",
+      "state": "SC",
+      "countryCode": "US",
+      "postalCode": "29418",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "5551 Porsche Blvd., Suite 102"
+    },
+    {
+      "id": 16882,
+      "name": "Eisenhower Park Enrollment Center",
+      "shortName": "Eisenhower Park Enrollment Center",
+      "city": "Nassau County - Westbury",
+      "state": "NY",
+      "countryCode": "US",
+      "postalCode": "11590",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Eisenhower Park, Lot 6A near Newbridge Ave , Building Next to Parking Lot 6A"
+    },
+    {
+      "id": 16884,
+      "name": "Maryland Cruise Terminal - EC",
+      "shortName": "Maryland Cruise Terminal - EC",
+      "city": "BALTIMORE",
+      "state": "MD",
+      "countryCode": "US",
+      "postalCode": "21230",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "2001 E MCCOMAS ST"
+    },
+    {
+      "id": 16938,
+      "name": "Chattanooga Enrollment Center",
+      "shortName": "Chattanooga Enrollment Center",
+      "city": "CHATTANOOGA",
+      "state": "TN",
+      "countryCode": "US",
+      "postalCode": "37421",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1001 Airport Road, suite #26"
+    },
+    {
+      "id": 16939,
+      "name": "Trent Lott Enrollment Center",
+      "shortName": "Trent Lott Enrollment Center",
+      "city": "MOSS POINT",
+      "state": "MS",
+      "countryCode": "US",
+      "postalCode": "39563",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "8301 SARACENNIA RD, Suite 6"
+    },
+    {
+      "id": 16943,
+      "name": "Sioux Falls Regional Airport",
+      "shortName": "Sioux Falls Regional Airport",
+      "city": "SIOUX FALLS",
+      "state": "SD",
+      "countryCode": "US",
+      "postalCode": "57104",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "2801 N. Jaycee Lane, Suite 16, Sioux Falls Regional Airport"
+    },
+    {
+      "id": 16944,
+      "name": "Rochester International Airport ",
+      "shortName": "Rochester International Airport ",
+      "city": "ROCHESTER",
+      "state": "MN",
+      "countryCode": "US",
+      "postalCode": "55902",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "7600 Helgerson DR SW"
+    },
+    {
+      "id": 16970,
+      "name": "INDIANAPOLIS PORT OFFICE Enrollment Center",
+      "shortName": "INDIANAPOLIS PORT OFFICE Enrollment Center",
+      "city": "INDIANAPOLIS",
+      "state": "IN",
+      "countryCode": "US",
+      "postalCode": "46241",
+      "tzData": "America/Indiana/Indianapolis",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1945 SOUTH BANNER AVE"
+    },
+    {
+      "id": 16978,
+      "name": "Colorado Springs Airport",
+      "shortName": "Colorado Springs Airport",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "countryCode": "US",
+      "postalCode": "80916",
+      "tzData": "America/Denver",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "7770 B, Milton E. Proby Pkwy"
+    },
+    {
+      "id": 17017,
+      "name": "CBP-MEXICO CITY ENROLLMENT CENTER",
+      "shortName": "CBP-MEXICO CITY ENROLLMENT CENTER",
+      "city": "MEXICO CITY",
+      "state": "HID",
+      "countryCode": "MX",
+      "postalCode": "11500",
+      "tzData": "America/Mexico_City",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Presa Angostura 225, Col. Irrigación"
+    },
+    {
+      "id": 17030,
+      "name": "Doha Enrollment Center",
+      "shortName": "Doha Enrollment Center",
+      "city": "Doha",
+      "state": "",
+      "countryCode": "QA",
+      "postalCode": "00000",
+      "tzData": "Asia/Qatar",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "Hamad International Airport , P.O. Box 24659"
+    },
+    {
+      "id": 17042,
+      "name": "WILL ROGERS INTERNATIONAL AIRPORT ",
+      "shortName": "WILL ROGERS INTERNATIONAL AIRPORT ",
+      "city": "OKLAHOMA CITY",
+      "state": "OK",
+      "countryCode": "US",
+      "postalCode": "73159",
+      "tzData": "America/Chicago",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "7100 Terminal Drive"
+    },
+    {
+      "id": 17057,
+      "name": "Hillsborough Enrollment Center",
+      "shortName": "Hillsborough Enrollment Center",
+      "city": "TAMPA",
+      "state": "FL",
+      "countryCode": "US",
+      "postalCode": "33634",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "5519 W HILLSBOROUGH AVE"
+    },
+    {
+      "id": 17078,
+      "name": "Port of El Paso Enrollment Center",
+      "shortName": "Port of El Paso Enrollment Center",
+      "city": "EL PASO",
+      "state": "TX",
+      "countryCode": "US",
+      "postalCode": "79901",
+      "tzData": "America/Denver",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "1000 S. EL PASO STREET"
+    },
+    {
+      "id": 17080,
+      "name": "Pensacola Enrollment Center",
+      "shortName": "Pensacola Enrollment Center",
+      "city": "PENSACOLA",
+      "state": "FL",
+      "countryCode": "US",
+      "postalCode": "32504",
+      "tzData": "America/New_York",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "4121 Jerry L Maygarden Rd"
+    },
+    {
+      "id": 17102,
+      "name": "Detroit Metropolitan Airport McNamara ",
+      "shortName": "Detroit Metropolitan Airport McNamara ",
+      "city": "ROMULUS",
+      "state": "MI",
+      "countryCode": "US",
+      "postalCode": "48242",
+      "tzData": "America/Detroit",
+      "programs": [
+        "Global Entry"
+      ],
+      "address": "2596 WORLD GATEWAY PLACE  BLDG 830"
+    }
+  ]
+}

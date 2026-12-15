@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "2.0",
+  "license": "MIT",
+  "generatedAt": "2026-12-15T07:53:43.649Z",
+  "methodology": "Direct read-only queries to official public upstream APIs and pages. Zero credentials, zero auto-checkout.",
+  "health": {
+    "okSources": 9,
+    "totalSources": 9
+  },
+  "snapshots": {
+    "appleCnMacRefurb": {
+      "ok": true,
+      "durationMs": 73,
+      "totalInStore": 202,
+      "highRam24GbPlusCount": 118,
+      "cheapestHighRamSample": [
+        {
+          "title": "翻新 Mac mini Apple M4 芯片 (配备 10 核中央处理器和 10 核图形处理器) 和千兆以太网端口",
+          "ramGb": 24,
+          "storageGb": 256,
+          "priceCny": 6399
+        },
+        {
+          "title": "翻新 Mac mini Apple M4 芯片 (配备 10 核中央处理器和 10 核图形处理器) 和千兆以太网端口",
+          "ramGb": 24,
+          "storageGb": 512,
+          "priceCny": 7599
+        },
+        {
+          "title": "翻新 13 英寸 MacBook Air Apple M2 芯片 (配备 8 核中央处理器和 10 核图形处理器) - 星光色",
+          "ramGb": 24,
+          "storageGb": 256,
+          "priceCny": 7699
+        }
+      ]
+    },
+    "cbpSfo5446": {
+      "ok": true,
+      "durationMs": 1837,
+      "locationId": 5446,
+      "name": "San Francisco SFO",
+      "soonestSlot": "2026-12-15T08:40",
+      "returnedSlots": 3
+    },
+    "cbpJfk5140": {
+      "ok": true,
+      "durationMs": 916,
+      "locationId": 5140,
+      "name": "New York JFK",
+      "soonestSlot": "2026-12-15T06:30",
+      "returnedSlots": 3
+    },
+    "cbpBlaine5020": {
+      "ok": true,
+      "durationMs": 839,
+      "locationId": 5020,
+      "name": "Blaine WA (NEXUS)",
+      "soonestSlot": "2026-12-15T08:00",
+      "returnedSlots": 3
+    },
+    "kyotoNintendoMuseum": {
+      "ok": true,
+      "durationMs": 6238,
+      "tokyoDate": "2026-12-15",
+      "totalAvailableDays": 13,
+      "totalSoldOutDays": 47,
+      "months": [
+        {
+          "month": "2026-12",
+          "phase": "On sale",
+          "availableDays": 0,
+          "soldOutDays": 12,
+          "drawingDays": 0
+        },
+        {
+          "month": "2027-01",
+          "phase": "On sale",
+          "availableDays": 0,
+          "soldOutDays": 24,
+          "drawingDays": 0
+        },
+        {
+          "month": "2027-02",
+          "phase": "On sale",
+          "availableDays": 13,
+          "soldOutDays": 11,
+          "drawingDays": 0
+        },
+        {
+          "month": "2027-03",
+          "phase": "Drawing",
+          "availableDays": 0,
+          "soldOutDays": 0,
+          "drawingDays": 26
+        }
+      ]
+    },
+    "szHousingNotices": {
+      "ok": true,
+      "durationMs": 1058,
+      "totalParsed": 20,
+      "noiseFilteredCount": 2,
+      "cleanNoticeCount": 18,
+      "latestCleanSample": [
+        {
+          "date": "2026-12-09",
+          "title": "深圳市住房保障署关于安居型商品房认购资格审核结果公示的通告（住保售〔2026〕094号批次）"
+        },
+        {
+          "date": "2026-12-09",
+          "title": "深圳市住房保障署关于安居型商品房认购资格审核结果公示的通告（住保售〔2026〕091号批次）"
+        },
+        {
+          "date": "2026-12-08",
+          "title": "关于面向人才配售住房有关事项的通知（2026097-1）"
+        }
+      ]
+    },
+    "cisaKevCatalog": {
+      "ok": true,
+      "durationMs": 2954,
+      "catalogVersion": "2026.12.11",
+      "dateReleased": "2026-12-11T20:18:40.5654Z",
+      "totalInCatalog": 1826,
+      "latestCves": [
+        {
+          "cveID": "CVE-2026-140097",
+          "vendorProject": "Vite",
+          "product": "Vite",
+          "dateAdded": "2026-12-11",
+          "dueDate": "2026-12-14"
+        },
+        {
+          "cveID": "CVE-2026-136858",
+          "vendorProject": "JetBrains",
+          "product": "TeamCity",
+          "dateAdded": "2026-12-10",
+          "dueDate": "2026-12-13"
+        },
+        {
+          "cveID": "CVE-2026-147577",
+          "vendorProject": "Fortinet",
+          "product": "FortiAnalyzer and FortiManager",
+          "dateAdded": "2026-12-10",
+          "dueDate": "2026-12-13"
+        }
+      ]
+    },
+    "siliconValleyDirectJobs": {
+      "ok": true,
+      "durationMs": 1851,
+      "totalOpeningsAcrossSampledBoards": 1781,
+      "boards": [
+        {
+          "company": "Anthropic",
+          "companySlug": "anthropic",
+          "ats": "greenhouse",
+          "totalOpenings": 718,
+          "ok": true
+        },
+        {
+          "company": "Stripe",
+          "companySlug": "stripe",
+          "ats": "greenhouse",
+          "totalOpenings": 734,
+          "ok": true
+        },
+        {
+          "company": "Figma",
+          "companySlug": "figma",
+          "ats": "greenhouse",
+          "totalOpenings": 151,
+          "ok": true
+        },
+        {
+          "company": "Linear",
+          "companySlug": "linear",
+          "ats": "ashby",
+          "totalOpenings": 31,
+          "ok": true
+        },
+        {
+          "company": "Perplexity",
+          "companySlug": "perplexity",
+          "ats": "ashby",
+          "totalOpenings": 147,
+          "ok": true
+        }
+      ]
+    },
+    "aiGpuOnDemandFloor": {
+      "ok": true,
+      "durationMs": 3018,
+      "H100": {
+        "cheapestPerGpuUsdHr": 3.13,
+        "provider": "massedcompute",
+        "gpuModel": "H100",
+        "matchedOffers": 6
+      },
+      "A100": {
+        "cheapestPerGpuUsdHr": 0.57,
+        "provider": "akash-network",
+        "gpuModel": "A100 SXM4",
+        "matchedOffers": 20
+      },
+      "RTX4090": {
+        "cheapestPerGpuUsdHr": 0.34,
+        "provider": "akash-network",
+        "gpuModel": "RTX4090 PCIe",
+        "matchedOffers": 1
+      }
+    }
+  }
+}

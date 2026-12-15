@@ -1,0 +1,27 @@
+{
+  "name": "awesome-scarcity-drop-radar",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency Node.js 18+ CLIs, 5 MIT open datasets, and a 50-category encyclopedia for official scarce restocks, cancellation slots, and critical release windows.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Domainsun/awesome-scarcity-drop-radar.git"
+  },
+  "homepage": "https://slot.luckhub.cc",
+  "scripts": {
+    "check:apple": "node scripts/check-apple-refurb.mjs",
+    "check:ge": "node scripts/check-global-entry.mjs",
+    "check:nintendo": "node scripts/check-nintendo-museum.mjs",
+    "check:sz-housing": "node scripts/check-sz-housing.mjs",
+    "check:cisa-kev": "node scripts/check-cisa-kev.mjs",
+    "check:sv-jobs": "node scripts/check-silicon-valley-jobs.mjs",
+    "check:ai-gpu": "node scripts/check-ai-gpu-prices.mjs",
+    "snapshot": "node scripts/generate-daily-snapshot.mjs"
+  },
+  "dependencies": {}
+}

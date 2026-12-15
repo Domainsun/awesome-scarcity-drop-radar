@@ -1,0 +1,117 @@
+{
+  "source": "https://www.recreation.gov/",
+  "license": "MIT",
+  "updatedAt": "2026-12-15",
+  "description": "12 flagship US National Park campgrounds on Recreation.gov with official facility IDs, release schedules, and public monthly availability calendar endpoint templates.",
+  "publicAvailabilityApiTemplate": "https://www.recreation.gov/api/camps/availability/campground/{campgroundId}/month?start_date={YYYY-MM}-01T00:00:00.000Z",
+  "campgrounds": [
+    {
+      "campgroundId": "232447",
+      "park": "Yosemite National Park",
+      "parkCn": "优胜美地国家公园",
+      "officialName": "Upper Pines Campground",
+      "state": "CA",
+      "releaseRule": "Monthly block on the 15th at 7:00 AM PT, 5 months ahead",
+      "officialUrl": "https://www.recreation.gov/camping/campgrounds/232447"
+    },
+    {
+      "campgroundId": "232450",
+      "park": "Yosemite National Park",
+      "parkCn": "优胜美地国家公园",
+      "officialName": "Lower Pines Campground",
+      "state": "CA",
+      "releaseRule": "Monthly block on the 15th at 7:00 AM PT, 5 months ahead",
+      "officialUrl": "https://www.recreation.gov/camping/campgrounds/232450"
+    },
+    {
+      "campgroundId": "232449",
+      "park": "Yosemite National Park",
+      "parkCn": "优胜美地国家公园",
+      "officialName": "North Pines Campground",
+      "state": "CA",
+      "releaseRule": "Early-access lottery + cancellation drops",
+      "officialUrl": "https://www.recreation.gov/camping/campgrounds/232449"
+    },
+    {
+      "campgroundId": "232446",
+      "park": "Yosemite National Park",
+      "parkCn": "优胜美地国家公园",
+      "officialName": "Wawona Campground",
+      "state": "CA",
+      "releaseRule": "Monthly block on the 15th at 7:00 AM PT, 5 months ahead",
+      "officialUrl": "https://www.recreation.gov/camping/campgrounds/232446"
+    },
+    {
+      "campgroundId": "232445",
+      "park": "Zion National Park",
+      "parkCn": "锡安国家公园",
+      "officialName": "Watchman Campground",
+      "state": "UT",
+      "releaseRule": "Rolling daily 6 months ahead at 7:00 AM PT",
+      "officialUrl": "https://www.recreation.gov/camping/campgrounds/232445"
+    },
+    {
+      "campgroundId": "232490",
+      "park": "Grand Canyon National Park",
+      "parkCn": "大峡谷国家公园",
+      "officialName": "Mather Campground",
+      "state": "AZ",
+      "releaseRule": "Rolling daily 6 months ahead at 7:00 AM PT",
+      "officialUrl": "https://www.recreation.gov/camping/campgrounds/232490"
+    },
+    {
+      "campgroundId": "232493",
+      "park": "Glacier National Park",
+      "parkCn": "冰川国家公园",
+      "officialName": "Fish Creek Campground",
+      "state": "MT",
+      "releaseRule": "Rolling daily 6 months ahead at 7:00 AM PT",
+      "officialUrl": "https://www.recreation.gov/camping/campgrounds/232493"
+    },
+    {
+      "campgroundId": "232492",
+      "park": "Glacier National Park",
+      "parkCn": "冰川国家公园",
+      "officialName": "St. Mary Campground",
+      "state": "MT",
+      "releaseRule": "Rolling daily 6 months ahead at 7:00 AM PT",
+      "officialUrl": "https://www.recreation.gov/camping/campgrounds/232492"
+    },
+    {
+      "campgroundId": "232508",
+      "park": "Acadia National Park",
+      "parkCn": "阿卡迪亚国家公园",
+      "officialName": "Blackwoods Campground",
+      "state": "ME",
+      "releaseRule": "Rolling daily 2 months ahead at 10:00 AM ET",
+      "officialUrl": "https://www.recreation.gov/camping/campgrounds/232508"
+    },
+    {
+      "campgroundId": "272300",
+      "park": "Joshua Tree National Park",
+      "parkCn": "约书亚树国家公园",
+      "officialName": "Jumbo Rocks Campground",
+      "state": "CA",
+      "releaseRule": "Rolling daily 6 months ahead at 7:00 AM PT",
+      "officialUrl": "https://www.recreation.gov/camping/campgrounds/272300"
+    },
+    {
+      "campgroundId": "234059",
+      "park": "Arches National Park",
+      "parkCn": "拱门国家公园",
+      "officialName": "Devils Garden Campground",
+      "state": "UT",
+      "releaseRule": "Rolling daily 6 months ahead at 7:00 AM PT",
+      "officialUrl": "https://www.recreation.gov/camping/campgrounds/234059"
+    },
+    {
+      "campgroundId": "232463",
+      "park": "Rocky Mountain National Park",
+      "parkCn": "落基山国家公园",
+      "officialName": "Moraine Park Campground",
+      "state": "CO",
+      "releaseRule": "Rolling daily 6 months ahead at 7:00 AM PT",
+      "officialUrl": "https://www.recreation.gov/camping/campgrounds/232463"
+    }
+  ]
+}
