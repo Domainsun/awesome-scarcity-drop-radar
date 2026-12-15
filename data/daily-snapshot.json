@@ -1,16 +1,16 @@
 {
   "schemaVersion": "2.0",
   "license": "MIT",
-  "generatedAt": "2026-12-15T07:53:43.649Z",
+  "generatedAt": "2026-12-15T07:55:38.509Z",
   "methodology": "Direct read-only queries to official public upstream APIs and pages. Zero credentials, zero auto-checkout.",
   "health": {
-    "okSources": 9,
+    "okSources": 8,
     "totalSources": 9
   },
   "snapshots": {
     "appleCnMacRefurb": {
       "ok": true,
-      "durationMs": 73,
+      "durationMs": 657,
       "totalInStore": 202,
       "highRam24GbPlusCount": 118,
       "cheapestHighRamSample": [
@@ -36,7 +36,7 @@
     },
     "cbpSfo5446": {
       "ok": true,
-      "durationMs": 1837,
+      "durationMs": 642,
       "locationId": 5446,
       "name": "San Francisco SFO",
       "soonestSlot": "2026-12-15T08:40",
@@ -44,7 +44,7 @@
     },
     "cbpJfk5140": {
       "ok": true,
-      "durationMs": 916,
+      "durationMs": 642,
       "locationId": 5140,
       "name": "New York JFK",
       "soonestSlot": "2026-12-15T06:30",
@@ -52,7 +52,7 @@
     },
     "cbpBlaine5020": {
       "ok": true,
-      "durationMs": 839,
+      "durationMs": 641,
       "locationId": 5020,
       "name": "Blaine WA (NEXUS)",
       "soonestSlot": "2026-12-15T08:00",
@@ -60,7 +60,7 @@
     },
     "kyotoNintendoMuseum": {
       "ok": true,
-      "durationMs": 6238,
+      "durationMs": 3113,
       "tokyoDate": "2026-12-15",
       "totalAvailableDays": 13,
       "totalSoldOutDays": 47,
@@ -96,29 +96,13 @@
       ]
     },
     "szHousingNotices": {
-      "ok": true,
-      "durationMs": 1058,
-      "totalParsed": 20,
-      "noiseFilteredCount": 2,
-      "cleanNoticeCount": 18,
-      "latestCleanSample": [
-        {
-          "date": "2026-12-09",
-          "title": "深圳市住房保障署关于安居型商品房认购资格审核结果公示的通告（住保售〔2026〕094号批次）"
-        },
-        {
-          "date": "2026-12-09",
-          "title": "深圳市住房保障署关于安居型商品房认购资格审核结果公示的通告（住保售〔2026〕091号批次）"
-        },
-        {
-          "date": "2026-12-08",
-          "title": "关于面向人才配售住房有关事项的通知（2026097-1）"
-        }
-      ]
+      "ok": false,
+      "durationMs": 3466,
+      "error": "fetch failed"
     },
     "cisaKevCatalog": {
       "ok": true,
-      "durationMs": 2954,
+      "durationMs": 322,
       "catalogVersion": "2026.12.11",
       "dateReleased": "2026-12-11T20:18:40.5654Z",
       "totalInCatalog": 1826,
@@ -148,7 +132,7 @@
     },
     "siliconValleyDirectJobs": {
       "ok": true,
-      "durationMs": 1851,
+      "durationMs": 399,
       "totalOpeningsAcrossSampledBoards": 1781,
       "boards": [
         {
@@ -190,12 +174,12 @@
     },
     "aiGpuOnDemandFloor": {
       "ok": true,
-      "durationMs": 3018,
+      "durationMs": 557,
       "H100": {
         "cheapestPerGpuUsdHr": 3.13,
         "provider": "massedcompute",
         "gpuModel": "H100",
-        "matchedOffers": 6
+        "matchedOffers": 7
       },
       "A100": {
         "cheapestPerGpuUsdHr": 0.57,
