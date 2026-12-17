@@ -1,18 +1,18 @@
 {
   "schemaVersion": "2.0",
   "license": "MIT",
-  "generatedAt": "2026-12-16T13:36:39.902Z",
+  "generatedAt": "2026-12-17T08:37:41.855Z",
   "methodology": "Direct read-only queries to official public upstream APIs and pages. Zero credentials, zero auto-checkout.",
   "health": {
-    "okSources": 9,
+    "okSources": 6,
     "totalSources": 9
   },
   "snapshots": {
     "appleCnMacRefurb": {
       "ok": true,
-      "durationMs": 716,
-      "totalInStore": 188,
-      "highRam24GbPlusCount": 106,
+      "durationMs": 1466,
+      "totalInStore": 180,
+      "highRam24GbPlusCount": 98,
       "cheapestHighRamSample": [
         {
           "title": "翻新 Mac mini Apple M4 芯片 (配备 10 核中央处理器和 10 核图形处理器) 和千兆以太网端口",
@@ -35,41 +35,32 @@
       ]
     },
     "cbpSfo5446": {
-      "ok": true,
-      "durationMs": 538,
-      "locationId": 5446,
-      "name": "San Francisco SFO",
-      "soonestSlot": "2027-01-26T08:00",
-      "returnedSlots": 3
+      "ok": false,
+      "durationMs": 337,
+      "error": "CBP Scheduler API HTTP 403 for location 5446"
     },
     "cbpJfk5140": {
-      "ok": true,
-      "durationMs": 533,
-      "locationId": 5140,
-      "name": "New York JFK",
-      "soonestSlot": "2026-12-16T08:40",
-      "returnedSlots": 3
+      "ok": false,
+      "durationMs": 219,
+      "error": "CBP Scheduler API HTTP 403 for location 5140"
     },
     "cbpBlaine5020": {
-      "ok": true,
-      "durationMs": 533,
-      "locationId": 5020,
-      "name": "Blaine WA (NEXUS)",
-      "soonestSlot": "2026-12-16T08:00",
-      "returnedSlots": 3
+      "ok": false,
+      "durationMs": 202,
+      "error": "CBP Scheduler API HTTP 403 for location 5020"
     },
     "kyotoNintendoMuseum": {
       "ok": true,
-      "durationMs": 3007,
-      "tokyoDate": "2026-12-16",
-      "totalAvailableDays": 10,
-      "totalSoldOutDays": 50,
+      "durationMs": 2535,
+      "tokyoDate": "2026-12-17",
+      "totalAvailableDays": 11,
+      "totalSoldOutDays": 48,
       "months": [
         {
           "month": "2026-12",
           "phase": "On sale",
           "availableDays": 0,
-          "soldOutDays": 12,
+          "soldOutDays": 11,
           "drawingDays": 0
         },
         {
@@ -82,8 +73,8 @@
         {
           "month": "2027-02",
           "phase": "On sale",
-          "availableDays": 10,
-          "soldOutDays": 14,
+          "availableDays": 11,
+          "soldOutDays": 13,
           "drawingDays": 0
         },
         {
@@ -97,7 +88,7 @@
     },
     "szHousingNotices": {
       "ok": true,
-      "durationMs": 3177,
+      "durationMs": 2251,
       "totalParsed": 20,
       "noiseFilteredCount": 1,
       "cleanNoticeCount": 19,
@@ -118,58 +109,58 @@
     },
     "cisaKevCatalog": {
       "ok": true,
-      "durationMs": 414,
-      "catalogVersion": "2026.12.15",
-      "dateReleased": "2026-12-15T17:48:53.3599Z",
-      "totalInCatalog": 1828,
+      "durationMs": 278,
+      "catalogVersion": "2026.12.16",
+      "dateReleased": "2026-12-16T20:17:57.528Z",
+      "totalInCatalog": 1850,
       "latestCves": [
         {
-          "cveID": "CVE-2026-142119",
-          "vendorProject": "ONLYOFFICE",
-          "product": "Workspace",
-          "dateAdded": "2026-12-15",
-          "dueDate": "2026-12-18"
+          "cveID": "CVE-2022-32793",
+          "vendorProject": "Apple",
+          "product": "Multiple Products",
+          "dateAdded": "2026-12-16",
+          "dueDate": "2026-12-19"
         },
         {
-          "cveID": "CVE-2026-123903",
-          "vendorProject": "Broadcom",
-          "product": "VMware vCenter Server",
-          "dateAdded": "2026-12-15",
-          "dueDate": "2026-12-18"
+          "cveID": "CVE-2022-26771",
+          "vendorProject": "Apple",
+          "product": "Multiple Products",
+          "dateAdded": "2026-12-16",
+          "dueDate": "2026-12-19"
         },
         {
-          "cveID": "CVE-2026-140097",
-          "vendorProject": "Vite",
-          "product": "Vite",
-          "dateAdded": "2026-12-11",
-          "dueDate": "2026-12-14"
+          "cveID": "CVE-2024-3157",
+          "vendorProject": "Google",
+          "product": "Chromium",
+          "dateAdded": "2026-12-16",
+          "dueDate": "2026-12-30"
         }
       ]
     },
     "siliconValleyDirectJobs": {
       "ok": true,
-      "durationMs": 518,
-      "totalOpeningsAcrossSampledBoards": 1781,
+      "durationMs": 422,
+      "totalOpeningsAcrossSampledBoards": 1790,
       "boards": [
         {
           "company": "Anthropic",
           "companySlug": "anthropic",
           "ats": "greenhouse",
-          "totalOpenings": 716,
+          "totalOpenings": 719,
           "ok": true
         },
         {
           "company": "Stripe",
           "companySlug": "stripe",
           "ats": "greenhouse",
-          "totalOpenings": 735,
+          "totalOpenings": 738,
           "ok": true
         },
         {
           "company": "Figma",
           "companySlug": "figma",
           "ats": "greenhouse",
-          "totalOpenings": 153,
+          "totalOpenings": 155,
           "ok": true
         },
         {
@@ -183,31 +174,31 @@
           "company": "Perplexity",
           "companySlug": "perplexity",
           "ats": "ashby",
-          "totalOpenings": 145,
+          "totalOpenings": 146,
           "ok": true
         }
       ]
     },
     "aiGpuOnDemandFloor": {
       "ok": true,
-      "durationMs": 758,
+      "durationMs": 656,
       "H100": {
         "cheapestPerGpuUsdHr": 2.55,
         "provider": "akash-network",
         "gpuModel": "H100 SXM5",
-        "matchedOffers": 4
+        "matchedOffers": 10
       },
       "A100": {
-        "cheapestPerGpuUsdHr": 0.57,
+        "cheapestPerGpuUsdHr": 0.56,
         "provider": "akash-network",
         "gpuModel": "A100 SXM4",
-        "matchedOffers": 18
+        "matchedOffers": 20
       },
       "RTX4090": {
         "cheapestPerGpuUsdHr": 0.34,
         "provider": "akash-network",
         "gpuModel": "RTX4090 PCIe",
-        "matchedOffers": 1
+        "matchedOffers": 2
       }
     }
   }
