@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "license": "MIT",
-  "generatedAt": "2026-12-17T08:37:41.855Z",
+  "generatedAt": "2026-12-18T08:30:25.576Z",
   "methodology": "Direct read-only queries to official public upstream APIs and pages. Zero credentials, zero auto-checkout.",
   "health": {
     "okSources": 6,
@@ -10,16 +10,10 @@
   "snapshots": {
     "appleCnMacRefurb": {
       "ok": true,
-      "durationMs": 1466,
-      "totalInStore": 180,
-      "highRam24GbPlusCount": 98,
+      "durationMs": 1008,
+      "totalInStore": 174,
+      "highRam24GbPlusCount": 92,
       "cheapestHighRamSample": [
-        {
-          "title": "翻新 Mac mini Apple M4 芯片 (配备 10 核中央处理器和 10 核图形处理器) 和千兆以太网端口",
-          "ramGb": 24,
-          "storageGb": 256,
-          "priceCny": 6399
-        },
         {
           "title": "翻新 Mac mini Apple M4 芯片 (配备 10 核中央处理器和 10 核图形处理器) 和千兆以太网端口",
           "ramGb": 24,
@@ -31,36 +25,42 @@
           "ramGb": 24,
           "storageGb": 256,
           "priceCny": 7699
+        },
+        {
+          "title": "翻新 Mac mini Apple M4 芯片 (配备 10 核中央处理器和 10 核图形处理器) 和 10Gb 以太网端口",
+          "ramGb": 24,
+          "storageGb": 512,
+          "priceCny": 8299
         }
       ]
     },
     "cbpSfo5446": {
       "ok": false,
-      "durationMs": 337,
+      "durationMs": 886,
       "error": "CBP Scheduler API HTTP 403 for location 5446"
     },
     "cbpJfk5140": {
       "ok": false,
-      "durationMs": 219,
+      "durationMs": 896,
       "error": "CBP Scheduler API HTTP 403 for location 5140"
     },
     "cbpBlaine5020": {
       "ok": false,
-      "durationMs": 202,
+      "durationMs": 911,
       "error": "CBP Scheduler API HTTP 403 for location 5020"
     },
     "kyotoNintendoMuseum": {
       "ok": true,
-      "durationMs": 2535,
-      "tokyoDate": "2026-12-17",
-      "totalAvailableDays": 11,
-      "totalSoldOutDays": 48,
+      "durationMs": 3090,
+      "tokyoDate": "2026-12-18",
+      "totalAvailableDays": 9,
+      "totalSoldOutDays": 49,
       "months": [
         {
           "month": "2026-12",
           "phase": "On sale",
-          "availableDays": 0,
-          "soldOutDays": 11,
+          "availableDays": 1,
+          "soldOutDays": 9,
           "drawingDays": 0
         },
         {
@@ -73,8 +73,8 @@
         {
           "month": "2027-02",
           "phase": "On sale",
-          "availableDays": 11,
-          "soldOutDays": 13,
+          "availableDays": 8,
+          "soldOutDays": 16,
           "drawingDays": 0
         },
         {
@@ -88,72 +88,72 @@
     },
     "szHousingNotices": {
       "ok": true,
-      "durationMs": 2251,
+      "durationMs": 1122,
       "totalParsed": 20,
-      "noiseFilteredCount": 1,
-      "cleanNoticeCount": 19,
+      "noiseFilteredCount": 0,
+      "cleanNoticeCount": 20,
       "latestCleanSample": [
         {
-          "date": "2026-12-16",
-          "title": "深圳市住房保障署关于安居型商品房配售公证摇号的通告（住保售〔2026〕094号批次）"
+          "date": "2026-12-18",
+          "title": "关于安居型商品房选房有关事项的通知（2026091-1批次）"
         },
         {
-          "date": "2026-12-16",
-          "title": "深圳市住房保障署关于安居型商品房认购资格终审结果的通告（住保售〔2026〕094号批次）"
+          "date": "2026-12-18",
+          "title": "深圳市住房保障署关于安居型商品房选房的通告（住保售〔2026〕091号批次）"
         },
         {
-          "date": "2026-12-16",
-          "title": "深圳市住房保障署关于安居型商品房配售公证摇号的通告（住保售〔2026〕091号批次）"
+          "date": "2026-12-18",
+          "title": "关于安居型商品房选房有关事项的通知（2026094-1批次）"
         }
       ]
     },
     "cisaKevCatalog": {
       "ok": true,
-      "durationMs": 278,
-      "catalogVersion": "2026.12.16",
-      "dateReleased": "2026-12-16T20:17:57.528Z",
-      "totalInCatalog": 1850,
+      "durationMs": 511,
+      "catalogVersion": "2026.12.17",
+      "dateReleased": "2026-12-17T20:04:47.4534Z",
+      "totalInCatalog": 1853,
       "latestCves": [
         {
-          "cveID": "CVE-2022-32793",
-          "vendorProject": "Apple",
-          "product": "Multiple Products",
-          "dateAdded": "2026-12-16",
-          "dueDate": "2026-12-19"
+          "cveID": "CVE-2026-151754",
+          "vendorProject": "Barracuda Networks",
+          "product": "Email Security Gateway (ESG)",
+          "dateAdded": "2026-12-17",
+          "dueDate": "2026-12-20"
         },
         {
-          "cveID": "CVE-2022-26771",
-          "vendorProject": "Apple",
-          "product": "Multiple Products",
-          "dateAdded": "2026-12-16",
-          "dueDate": "2026-12-19"
+          "cveID": "CVE-2026-154269",
+          "vendorProject": "Drupal",
+          "product": "Core",
+          "dateAdded": "2026-12-17",
+          "dueDate": "2026-12-20"
         },
         {
-          "cveID": "CVE-2024-3157",
-          "vendorProject": "Google",
-          "product": "Chromium",
-          "dateAdded": "2026-12-16",
-          "dueDate": "2026-12-30"
+          "cveID": "CVE-2026-133146",
+          "vendorProject": "Ping Identity",
+          "product": "PingAM",
+          "dateAdded": "2026-12-17",
+          "dueDate": "2026-12-20"
         }
       ]
     },
     "siliconValleyDirectJobs": {
       "ok": true,
-      "durationMs": 422,
-      "totalOpeningsAcrossSampledBoards": 1790,
+      "durationMs": 490,
+      "totalOpeningsAcrossSampledBoards": 1801,
       "boards": [
         {
           "company": "Anthropic",
           "companySlug": "anthropic",
           "ats": "greenhouse",
-          "totalOpenings": 719,
+          "totalOpenings": 721,
           "ok": true
         },
         {
           "company": "Stripe",
           "companySlug": "stripe",
           "ats": "greenhouse",
-          "totalOpenings": 738,
+          "totalOpenings": 742,
           "ok": true
         },
         {
@@ -174,16 +174,16 @@
           "company": "Perplexity",
           "companySlug": "perplexity",
           "ats": "ashby",
-          "totalOpenings": 146,
+          "totalOpenings": 151,
           "ok": true
         }
       ]
     },
     "aiGpuOnDemandFloor": {
       "ok": true,
-      "durationMs": 656,
+      "durationMs": 683,
       "H100": {
-        "cheapestPerGpuUsdHr": 2.55,
+        "cheapestPerGpuUsdHr": 2.56,
         "provider": "akash-network",
         "gpuModel": "H100 SXM5",
         "matchedOffers": 10
@@ -192,13 +192,13 @@
         "cheapestPerGpuUsdHr": 0.56,
         "provider": "akash-network",
         "gpuModel": "A100 SXM4",
-        "matchedOffers": 20
+        "matchedOffers": 22
       },
       "RTX4090": {
         "cheapestPerGpuUsdHr": 0.34,
         "provider": "akash-network",
         "gpuModel": "RTX4090 PCIe",
-        "matchedOffers": 2
+        "matchedOffers": 4
       }
     }
   }
