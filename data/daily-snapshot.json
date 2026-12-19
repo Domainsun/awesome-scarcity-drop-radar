@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "license": "MIT",
-  "generatedAt": "2026-12-18T08:30:25.576Z",
+  "generatedAt": "2026-12-19T08:10:40.567Z",
   "methodology": "Direct read-only queries to official public upstream APIs and pages. Zero credentials, zero auto-checkout.",
   "health": {
     "okSources": 6,
@@ -10,9 +10,9 @@
   "snapshots": {
     "appleCnMacRefurb": {
       "ok": true,
-      "durationMs": 1008,
-      "totalInStore": 174,
-      "highRam24GbPlusCount": 92,
+      "durationMs": 563,
+      "totalInStore": 172,
+      "highRam24GbPlusCount": 91,
       "cheapestHighRamSample": [
         {
           "title": "翻新 Mac mini Apple M4 芯片 (配备 10 核中央处理器和 10 核图形处理器) 和千兆以太网端口",
@@ -36,30 +36,30 @@
     },
     "cbpSfo5446": {
       "ok": false,
-      "durationMs": 886,
+      "durationMs": 260,
       "error": "CBP Scheduler API HTTP 403 for location 5446"
     },
     "cbpJfk5140": {
       "ok": false,
-      "durationMs": 896,
+      "durationMs": 219,
       "error": "CBP Scheduler API HTTP 403 for location 5140"
     },
     "cbpBlaine5020": {
       "ok": false,
-      "durationMs": 911,
+      "durationMs": 188,
       "error": "CBP Scheduler API HTTP 403 for location 5020"
     },
     "kyotoNintendoMuseum": {
       "ok": true,
-      "durationMs": 3090,
-      "tokyoDate": "2026-12-18",
-      "totalAvailableDays": 9,
-      "totalSoldOutDays": 49,
+      "durationMs": 2803,
+      "tokyoDate": "2026-12-19",
+      "totalAvailableDays": 7,
+      "totalSoldOutDays": 50,
       "months": [
         {
           "month": "2026-12",
           "phase": "On sale",
-          "availableDays": 1,
+          "availableDays": 0,
           "soldOutDays": 9,
           "drawingDays": 0
         },
@@ -73,8 +73,8 @@
         {
           "month": "2027-02",
           "phase": "On sale",
-          "availableDays": 8,
-          "soldOutDays": 16,
+          "availableDays": 7,
+          "soldOutDays": 17,
           "drawingDays": 0
         },
         {
@@ -88,7 +88,7 @@
     },
     "szHousingNotices": {
       "ok": true,
-      "durationMs": 1122,
+      "durationMs": 2642,
       "totalParsed": 20,
       "noiseFilteredCount": 0,
       "cleanNoticeCount": 20,
@@ -109,44 +109,44 @@
     },
     "cisaKevCatalog": {
       "ok": true,
-      "durationMs": 511,
-      "catalogVersion": "2026.12.17",
-      "dateReleased": "2026-12-17T20:04:47.4534Z",
-      "totalInCatalog": 1853,
+      "durationMs": 316,
+      "catalogVersion": "2026.12.18",
+      "dateReleased": "2026-12-18T19:46:51.5617Z",
+      "totalInCatalog": 1861,
       "latestCves": [
         {
-          "cveID": "CVE-2026-151754",
-          "vendorProject": "Barracuda Networks",
-          "product": "Email Security Gateway (ESG)",
-          "dateAdded": "2026-12-17",
-          "dueDate": "2026-12-20"
+          "cveID": "CVE-2026-152070",
+          "vendorProject": "Acronis",
+          "product": "Acronis Backup",
+          "dateAdded": "2026-12-18",
+          "dueDate": "2027-01-01"
         },
         {
-          "cveID": "CVE-2026-154269",
-          "vendorProject": "Drupal",
-          "product": "Core",
-          "dateAdded": "2026-12-17",
-          "dueDate": "2026-12-20"
+          "cveID": "CVE-2026-152079",
+          "vendorProject": "Acronis",
+          "product": "Acronis Backup",
+          "dateAdded": "2026-12-18",
+          "dueDate": "2027-01-01"
         },
         {
-          "cveID": "CVE-2026-133146",
-          "vendorProject": "Ping Identity",
-          "product": "PingAM",
-          "dateAdded": "2026-12-17",
-          "dueDate": "2026-12-20"
+          "cveID": "CVE-2026-146888",
+          "vendorProject": "Mitel",
+          "product": "MiCollab",
+          "dateAdded": "2026-12-18",
+          "dueDate": "2026-12-21"
         }
       ]
     },
     "siliconValleyDirectJobs": {
       "ok": true,
-      "durationMs": 490,
-      "totalOpeningsAcrossSampledBoards": 1801,
+      "durationMs": 460,
+      "totalOpeningsAcrossSampledBoards": 1804,
       "boards": [
         {
           "company": "Anthropic",
           "companySlug": "anthropic",
           "ats": "greenhouse",
-          "totalOpenings": 721,
+          "totalOpenings": 726,
           "ok": true
         },
         {
@@ -160,7 +160,7 @@
           "company": "Figma",
           "companySlug": "figma",
           "ats": "greenhouse",
-          "totalOpenings": 155,
+          "totalOpenings": 152,
           "ok": true
         },
         {
@@ -174,31 +174,31 @@
           "company": "Perplexity",
           "companySlug": "perplexity",
           "ats": "ashby",
-          "totalOpenings": 151,
+          "totalOpenings": 152,
           "ok": true
         }
       ]
     },
     "aiGpuOnDemandFloor": {
       "ok": true,
-      "durationMs": 683,
+      "durationMs": 780,
       "H100": {
         "cheapestPerGpuUsdHr": 2.56,
         "provider": "akash-network",
         "gpuModel": "H100 SXM5",
-        "matchedOffers": 10
+        "matchedOffers": 8
       },
       "A100": {
         "cheapestPerGpuUsdHr": 0.56,
         "provider": "akash-network",
         "gpuModel": "A100 SXM4",
-        "matchedOffers": 22
+        "matchedOffers": 27
       },
       "RTX4090": {
-        "cheapestPerGpuUsdHr": 0.34,
-        "provider": "akash-network",
-        "gpuModel": "RTX4090 PCIe",
-        "matchedOffers": 4
+        "cheapestPerGpuUsdHr": 0.49,
+        "provider": "boostrun",
+        "gpuModel": "RTX4090",
+        "matchedOffers": 2
       }
     }
   }
