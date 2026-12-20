@@ -1,17 +1,17 @@
 {
   "schemaVersion": "2.0",
   "license": "MIT",
-  "generatedAt": "2026-12-19T08:10:40.567Z",
+  "generatedAt": "2026-12-20T08:27:51.997Z",
   "methodology": "Direct read-only queries to official public upstream APIs and pages. Zero credentials, zero auto-checkout.",
   "health": {
-    "okSources": 6,
+    "okSources": 5,
     "totalSources": 9
   },
   "snapshots": {
     "appleCnMacRefurb": {
       "ok": true,
-      "durationMs": 563,
-      "totalInStore": 172,
+      "durationMs": 354,
+      "totalInStore": 170,
       "highRam24GbPlusCount": 91,
       "cheapestHighRamSample": [
         {
@@ -36,31 +36,31 @@
     },
     "cbpSfo5446": {
       "ok": false,
-      "durationMs": 260,
+      "durationMs": 223,
       "error": "CBP Scheduler API HTTP 403 for location 5446"
     },
     "cbpJfk5140": {
       "ok": false,
-      "durationMs": 219,
+      "durationMs": 172,
       "error": "CBP Scheduler API HTTP 403 for location 5140"
     },
     "cbpBlaine5020": {
       "ok": false,
-      "durationMs": 188,
+      "durationMs": 168,
       "error": "CBP Scheduler API HTTP 403 for location 5020"
     },
     "kyotoNintendoMuseum": {
       "ok": true,
-      "durationMs": 2803,
-      "tokyoDate": "2026-12-19",
-      "totalAvailableDays": 7,
+      "durationMs": 3049,
+      "tokyoDate": "2026-12-20",
+      "totalAvailableDays": 6,
       "totalSoldOutDays": 50,
       "months": [
         {
           "month": "2026-12",
           "phase": "On sale",
           "availableDays": 0,
-          "soldOutDays": 9,
+          "soldOutDays": 8,
           "drawingDays": 0
         },
         {
@@ -73,8 +73,8 @@
         {
           "month": "2027-02",
           "phase": "On sale",
-          "availableDays": 7,
-          "soldOutDays": 17,
+          "availableDays": 6,
+          "soldOutDays": 18,
           "drawingDays": 0
         },
         {
@@ -87,29 +87,13 @@
       ]
     },
     "szHousingNotices": {
-      "ok": true,
-      "durationMs": 2642,
-      "totalParsed": 20,
-      "noiseFilteredCount": 0,
-      "cleanNoticeCount": 20,
-      "latestCleanSample": [
-        {
-          "date": "2026-12-18",
-          "title": "关于安居型商品房选房有关事项的通知（2026091-1批次）"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "深圳市住房保障署关于安居型商品房选房的通告（住保售〔2026〕091号批次）"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "关于安居型商品房选房有关事项的通知（2026094-1批次）"
-        }
-      ]
+      "ok": false,
+      "durationMs": 1087,
+      "error": "fetch failed"
     },
     "cisaKevCatalog": {
       "ok": true,
-      "durationMs": 316,
+      "durationMs": 301,
       "catalogVersion": "2026.12.18",
       "dateReleased": "2026-12-18T19:46:51.5617Z",
       "totalInCatalog": 1861,
@@ -139,21 +123,21 @@
     },
     "siliconValleyDirectJobs": {
       "ok": true,
-      "durationMs": 460,
+      "durationMs": 469,
       "totalOpeningsAcrossSampledBoards": 1804,
       "boards": [
         {
           "company": "Anthropic",
           "companySlug": "anthropic",
           "ats": "greenhouse",
-          "totalOpenings": 726,
+          "totalOpenings": 727,
           "ok": true
         },
         {
           "company": "Stripe",
           "companySlug": "stripe",
           "ats": "greenhouse",
-          "totalOpenings": 742,
+          "totalOpenings": 741,
           "ok": true
         },
         {
@@ -181,7 +165,7 @@
     },
     "aiGpuOnDemandFloor": {
       "ok": true,
-      "durationMs": 780,
+      "durationMs": 737,
       "H100": {
         "cheapestPerGpuUsdHr": 2.56,
         "provider": "akash-network",
@@ -189,16 +173,16 @@
         "matchedOffers": 8
       },
       "A100": {
-        "cheapestPerGpuUsdHr": 0.56,
+        "cheapestPerGpuUsdHr": 1.07,
         "provider": "akash-network",
         "gpuModel": "A100 SXM4",
-        "matchedOffers": 27
+        "matchedOffers": 22
       },
       "RTX4090": {
-        "cheapestPerGpuUsdHr": 0.49,
-        "provider": "boostrun",
-        "gpuModel": "RTX4090",
-        "matchedOffers": 2
+        "cheapestPerGpuUsdHr": 0.34,
+        "provider": "akash-network",
+        "gpuModel": "RTX4090 PCIe",
+        "matchedOffers": 4
       }
     }
   }
