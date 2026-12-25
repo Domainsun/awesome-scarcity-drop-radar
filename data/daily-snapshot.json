@@ -1,17 +1,17 @@
 {
   "schemaVersion": "2.0",
   "license": "MIT",
-  "generatedAt": "2026-12-24T09:00:43.746Z",
+  "generatedAt": "2026-12-25T09:14:33.623Z",
   "methodology": "Direct read-only queries to official public upstream APIs and pages. Zero credentials, zero auto-checkout.",
   "health": {
-    "okSources": 6,
+    "okSources": 5,
     "totalSources": 9
   },
   "snapshots": {
     "appleCnMacRefurb": {
       "ok": true,
-      "durationMs": 544,
-      "totalInStore": 164,
+      "durationMs": 1362,
+      "totalInStore": 166,
       "highRam24GbPlusCount": 88,
       "cheapestHighRamSample": [
         {
@@ -36,31 +36,31 @@
     },
     "cbpSfo5446": {
       "ok": false,
-      "durationMs": 220,
+      "durationMs": 1036,
       "error": "CBP Scheduler API HTTP 403 for location 5446"
     },
     "cbpJfk5140": {
       "ok": false,
-      "durationMs": 252,
+      "durationMs": 1033,
       "error": "CBP Scheduler API HTTP 403 for location 5140"
     },
     "cbpBlaine5020": {
       "ok": false,
-      "durationMs": 223,
+      "durationMs": 1034,
       "error": "CBP Scheduler API HTTP 403 for location 5020"
     },
     "kyotoNintendoMuseum": {
       "ok": true,
-      "durationMs": 13484,
-      "tokyoDate": "2026-12-24",
+      "durationMs": 3012,
+      "tokyoDate": "2026-12-25",
       "totalAvailableDays": 0,
-      "totalSoldOutDays": 53,
+      "totalSoldOutDays": 52,
       "months": [
         {
           "month": "2026-12",
           "phase": "On sale",
           "availableDays": 0,
-          "soldOutDays": 5,
+          "soldOutDays": 4,
           "drawingDays": 0
         },
         {
@@ -87,29 +87,13 @@
       ]
     },
     "szHousingNotices": {
-      "ok": true,
-      "durationMs": 2701,
-      "totalParsed": 20,
-      "noiseFilteredCount": 0,
-      "cleanNoticeCount": 20,
-      "latestCleanSample": [
-        {
-          "date": "2026-12-23",
-          "title": "深圳市住房保障署关于保障性住房选房有关事项的通告（住保租〔2026〕044号批次）"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "深圳市住房保障署关于面向人才配售住房配售公证摇号的通告（住保售〔2026〕097号批次）"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "深圳市住房保障署关于面向人才配售住房认购资格终审结果的通告（住保售〔2026〕097号批次）"
-        }
-      ]
+      "ok": false,
+      "durationMs": 639,
+      "error": "fetch failed"
     },
     "cisaKevCatalog": {
       "ok": true,
-      "durationMs": 573,
+      "durationMs": 370,
       "catalogVersion": "2026.12.23",
       "dateReleased": "2026-12-23T17:48:01.4745Z",
       "totalInCatalog": 1867,
@@ -139,8 +123,8 @@
     },
     "siliconValleyDirectJobs": {
       "ok": true,
-      "durationMs": 655,
-      "totalOpeningsAcrossSampledBoards": 1795,
+      "durationMs": 353,
+      "totalOpeningsAcrossSampledBoards": 1791,
       "boards": [
         {
           "company": "Anthropic",
@@ -153,7 +137,7 @@
           "company": "Stripe",
           "companySlug": "stripe",
           "ats": "greenhouse",
-          "totalOpenings": 725,
+          "totalOpenings": 721,
           "ok": true
         },
         {
@@ -181,24 +165,24 @@
     },
     "aiGpuOnDemandFloor": {
       "ok": true,
-      "durationMs": 866,
+      "durationMs": 380,
       "H100": {
         "cheapestPerGpuUsdHr": 2.56,
         "provider": "akash-network",
         "gpuModel": "H100 SXM5",
-        "matchedOffers": 7
+        "matchedOffers": 9
       },
       "A100": {
         "cheapestPerGpuUsdHr": 0.56,
         "provider": "akash-network",
         "gpuModel": "A100 SXM4",
-        "matchedOffers": 20
+        "matchedOffers": 21
       },
       "RTX4090": {
         "cheapestPerGpuUsdHr": 0.34,
         "provider": "akash-network",
         "gpuModel": "RTX4090 PCIe",
-        "matchedOffers": 3
+        "matchedOffers": 1
       }
     }
   }
