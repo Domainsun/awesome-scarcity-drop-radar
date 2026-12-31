@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "license": "MIT",
-  "generatedAt": "2026-12-30T09:37:33.045Z",
+  "generatedAt": "2026-12-31T09:38:26.818Z",
   "methodology": "Direct read-only queries to official public upstream APIs and pages. Zero credentials, zero auto-checkout.",
   "health": {
     "okSources": 6,
@@ -10,9 +10,9 @@
   "snapshots": {
     "appleCnMacRefurb": {
       "ok": true,
-      "durationMs": 1402,
-      "totalInStore": 154,
-      "highRam24GbPlusCount": 79,
+      "durationMs": 494,
+      "totalInStore": 181,
+      "highRam24GbPlusCount": 88,
       "cheapestHighRamSample": [
         {
           "title": "翻新 Mac mini Apple M4 芯片 (配备 10 核中央处理器和 10 核图形处理器) 和千兆以太网端口",
@@ -36,23 +36,23 @@
     },
     "cbpSfo5446": {
       "ok": false,
-      "durationMs": 1035,
+      "durationMs": 139,
       "error": "CBP Scheduler API HTTP 403 for location 5446"
     },
     "cbpJfk5140": {
       "ok": false,
-      "durationMs": 1034,
+      "durationMs": 139,
       "error": "CBP Scheduler API HTTP 403 for location 5140"
     },
     "cbpBlaine5020": {
       "ok": false,
-      "durationMs": 1034,
+      "durationMs": 140,
       "error": "CBP Scheduler API HTTP 403 for location 5020"
     },
     "kyotoNintendoMuseum": {
       "ok": true,
-      "durationMs": 3108,
-      "tokyoDate": "2026-12-30",
+      "durationMs": 3352,
+      "tokyoDate": "2026-12-31",
       "totalAvailableDays": 0,
       "totalSoldOutDays": 48,
       "months": [
@@ -88,7 +88,7 @@
     },
     "szHousingNotices": {
       "ok": true,
-      "durationMs": 1255,
+      "durationMs": 1731,
       "totalParsed": 20,
       "noiseFilteredCount": 0,
       "cleanNoticeCount": 20,
@@ -109,38 +109,38 @@
     },
     "cisaKevCatalog": {
       "ok": true,
-      "durationMs": 477,
-      "catalogVersion": "2026.12.29",
-      "dateReleased": "2026-12-29T17:48:43.0698Z",
-      "totalInCatalog": 1874,
+      "durationMs": 432,
+      "catalogVersion": "2026.12.30",
+      "dateReleased": "2026-12-30T15:51:05.4745Z",
+      "totalInCatalog": 1882,
       "latestCves": [
         {
-          "cveID": "CVE-2026-161211",
-          "vendorProject": "Validator",
-          "product": "Nu.Validator",
-          "dateAdded": "2026-12-29",
-          "dueDate": "2027-01-01"
+          "cveID": "CVE-2026-107105",
+          "vendorProject": "Trellix",
+          "product": "Trellix HX Console",
+          "dateAdded": "2026-12-30",
+          "dueDate": "2027-01-02"
         },
         {
-          "cveID": "CVE-2026-52728",
-          "vendorProject": "pluginsGLPI",
-          "product": "GenericObject",
-          "dateAdded": "2026-12-29",
-          "dueDate": "2027-01-01"
+          "cveID": "CVE-2026-149566",
+          "vendorProject": "Broadcom",
+          "product": "VMware vCenter",
+          "dateAdded": "2026-12-30",
+          "dueDate": "2027-01-02"
         },
         {
-          "cveID": "CVE-2020-15175",
-          "vendorProject": "GLPI Project / Teclib",
-          "product": "GLPI",
-          "dateAdded": "2026-12-29",
-          "dueDate": "2027-01-01"
+          "cveID": "CVE-2026-13403",
+          "vendorProject": "Trellix",
+          "product": "Trellix HX Console",
+          "dateAdded": "2026-12-30",
+          "dueDate": "2027-01-02"
         }
       ]
     },
     "siliconValleyDirectJobs": {
       "ok": true,
-      "durationMs": 548,
-      "totalOpeningsAcrossSampledBoards": 1791,
+      "durationMs": 534,
+      "totalOpeningsAcrossSampledBoards": 1787,
       "boards": [
         {
           "company": "Anthropic",
@@ -153,7 +153,7 @@
           "company": "Stripe",
           "companySlug": "stripe",
           "ats": "greenhouse",
-          "totalOpenings": 720,
+          "totalOpenings": 717,
           "ok": true
         },
         {
@@ -174,32 +174,27 @@
           "company": "Perplexity",
           "companySlug": "perplexity",
           "ats": "ashby",
-          "totalOpenings": 153,
+          "totalOpenings": 152,
           "ok": true
         }
       ]
     },
     "aiGpuOnDemandFloor": {
       "ok": true,
-      "durationMs": 663,
+      "durationMs": 712,
       "H100": {
         "cheapestPerGpuUsdHr": 2.56,
         "provider": "akash-network",
         "gpuModel": "H100 SXM5",
-        "matchedOffers": 10
+        "matchedOffers": 7
       },
       "A100": {
         "cheapestPerGpuUsdHr": 0.56,
         "provider": "akash-network",
         "gpuModel": "A100 SXM4",
-        "matchedOffers": 17
+        "matchedOffers": 14
       },
-      "RTX4090": {
-        "cheapestPerGpuUsdHr": 0.34,
-        "provider": "akash-network",
-        "gpuModel": "RTX4090 PCIe",
-        "matchedOffers": 3
-      }
+      "RTX4090": null
     }
   }
 }
