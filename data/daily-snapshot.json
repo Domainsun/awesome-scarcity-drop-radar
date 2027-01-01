@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "license": "MIT",
-  "generatedAt": "2026-12-31T09:38:26.818Z",
+  "generatedAt": "2027-01-01T09:56:51.908Z",
   "methodology": "Direct read-only queries to official public upstream APIs and pages. Zero credentials, zero auto-checkout.",
   "health": {
     "okSources": 6,
@@ -10,7 +10,7 @@
   "snapshots": {
     "appleCnMacRefurb": {
       "ok": true,
-      "durationMs": 494,
+      "durationMs": 791,
       "totalInStore": 181,
       "highRam24GbPlusCount": 88,
       "cheapestHighRamSample": [
@@ -36,33 +36,26 @@
     },
     "cbpSfo5446": {
       "ok": false,
-      "durationMs": 139,
+      "durationMs": 696,
       "error": "CBP Scheduler API HTTP 403 for location 5446"
     },
     "cbpJfk5140": {
       "ok": false,
-      "durationMs": 139,
+      "durationMs": 696,
       "error": "CBP Scheduler API HTTP 403 for location 5140"
     },
     "cbpBlaine5020": {
       "ok": false,
-      "durationMs": 140,
+      "durationMs": 695,
       "error": "CBP Scheduler API HTTP 403 for location 5020"
     },
     "kyotoNintendoMuseum": {
       "ok": true,
-      "durationMs": 3352,
-      "tokyoDate": "2026-12-31",
+      "durationMs": 2777,
+      "tokyoDate": "2027-01-01",
       "totalAvailableDays": 0,
       "totalSoldOutDays": 48,
       "months": [
-        {
-          "month": "2026-12",
-          "phase": "Closed/Unopened",
-          "availableDays": 0,
-          "soldOutDays": 0,
-          "drawingDays": 0
-        },
         {
           "month": "2027-01",
           "phase": "On sale",
@@ -79,6 +72,13 @@
         },
         {
           "month": "2027-03",
+          "phase": "Closed/Unopened",
+          "availableDays": 0,
+          "soldOutDays": 0,
+          "drawingDays": 0
+        },
+        {
+          "month": "2027-04",
           "phase": "Drawing",
           "availableDays": 0,
           "soldOutDays": 0,
@@ -88,7 +88,7 @@
     },
     "szHousingNotices": {
       "ok": true,
-      "durationMs": 1731,
+      "durationMs": 2002,
       "totalParsed": 20,
       "noiseFilteredCount": 0,
       "cleanNoticeCount": 20,
@@ -109,11 +109,18 @@
     },
     "cisaKevCatalog": {
       "ok": true,
-      "durationMs": 432,
-      "catalogVersion": "2026.12.30",
-      "dateReleased": "2026-12-30T15:51:05.4745Z",
-      "totalInCatalog": 1882,
+      "durationMs": 317,
+      "catalogVersion": "2026.12.31",
+      "dateReleased": "2026-12-31T16:00:17.7836Z",
+      "totalInCatalog": 1883,
       "latestCves": [
+        {
+          "cveID": "CVE-2026-160777",
+          "vendorProject": "Halo Service Solutions",
+          "product": "HaloPSA",
+          "dateAdded": "2026-12-31",
+          "dueDate": "2027-01-03"
+        },
         {
           "cveID": "CVE-2026-107105",
           "vendorProject": "Trellix",
@@ -127,26 +134,19 @@
           "product": "VMware vCenter",
           "dateAdded": "2026-12-30",
           "dueDate": "2027-01-02"
-        },
-        {
-          "cveID": "CVE-2026-13403",
-          "vendorProject": "Trellix",
-          "product": "Trellix HX Console",
-          "dateAdded": "2026-12-30",
-          "dueDate": "2027-01-02"
         }
       ]
     },
     "siliconValleyDirectJobs": {
       "ok": true,
-      "durationMs": 534,
-      "totalOpeningsAcrossSampledBoards": 1787,
+      "durationMs": 277,
+      "totalOpeningsAcrossSampledBoards": 1791,
       "boards": [
         {
           "company": "Anthropic",
           "companySlug": "anthropic",
           "ats": "greenhouse",
-          "totalOpenings": 735,
+          "totalOpenings": 736,
           "ok": true
         },
         {
@@ -174,27 +174,32 @@
           "company": "Perplexity",
           "companySlug": "perplexity",
           "ats": "ashby",
-          "totalOpenings": 152,
+          "totalOpenings": 155,
           "ok": true
         }
       ]
     },
     "aiGpuOnDemandFloor": {
       "ok": true,
-      "durationMs": 712,
+      "durationMs": 432,
       "H100": {
         "cheapestPerGpuUsdHr": 2.56,
         "provider": "akash-network",
         "gpuModel": "H100 SXM5",
-        "matchedOffers": 7
+        "matchedOffers": 9
       },
       "A100": {
         "cheapestPerGpuUsdHr": 0.56,
         "provider": "akash-network",
         "gpuModel": "A100 SXM4",
-        "matchedOffers": 14
+        "matchedOffers": 19
       },
-      "RTX4090": null
+      "RTX4090": {
+        "cheapestPerGpuUsdHr": 0.6,
+        "provider": "excesssupply",
+        "gpuModel": "RTX4090",
+        "matchedOffers": 1
+      }
     }
   }
 }
