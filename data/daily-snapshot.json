@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "license": "MIT",
-  "generatedAt": "2027-01-01T09:56:51.908Z",
+  "generatedAt": "2027-01-02T09:23:01.315Z",
   "methodology": "Direct read-only queries to official public upstream APIs and pages. Zero credentials, zero auto-checkout.",
   "health": {
     "okSources": 6,
@@ -10,7 +10,7 @@
   "snapshots": {
     "appleCnMacRefurb": {
       "ok": true,
-      "durationMs": 791,
+      "durationMs": 852,
       "totalInStore": 181,
       "highRam24GbPlusCount": 88,
       "cheapestHighRamSample": [
@@ -36,23 +36,23 @@
     },
     "cbpSfo5446": {
       "ok": false,
-      "durationMs": 696,
+      "durationMs": 757,
       "error": "CBP Scheduler API HTTP 403 for location 5446"
     },
     "cbpJfk5140": {
       "ok": false,
-      "durationMs": 696,
+      "durationMs": 753,
       "error": "CBP Scheduler API HTTP 403 for location 5140"
     },
     "cbpBlaine5020": {
       "ok": false,
-      "durationMs": 695,
+      "durationMs": 751,
       "error": "CBP Scheduler API HTTP 403 for location 5020"
     },
     "kyotoNintendoMuseum": {
       "ok": true,
-      "durationMs": 2777,
-      "tokyoDate": "2027-01-01",
+      "durationMs": 2862,
+      "tokyoDate": "2027-01-02",
       "totalAvailableDays": 0,
       "totalSoldOutDays": 48,
       "months": [
@@ -88,7 +88,7 @@
     },
     "szHousingNotices": {
       "ok": true,
-      "durationMs": 2002,
+      "durationMs": 1231,
       "totalParsed": 20,
       "noiseFilteredCount": 0,
       "cleanNoticeCount": 20,
@@ -109,7 +109,7 @@
     },
     "cisaKevCatalog": {
       "ok": true,
-      "durationMs": 317,
+      "durationMs": 312,
       "catalogVersion": "2026.12.31",
       "dateReleased": "2026-12-31T16:00:17.7836Z",
       "totalInCatalog": 1883,
@@ -139,21 +139,21 @@
     },
     "siliconValleyDirectJobs": {
       "ok": true,
-      "durationMs": 277,
+      "durationMs": 275,
       "totalOpeningsAcrossSampledBoards": 1791,
       "boards": [
         {
           "company": "Anthropic",
           "companySlug": "anthropic",
           "ats": "greenhouse",
-          "totalOpenings": 736,
+          "totalOpenings": 737,
           "ok": true
         },
         {
           "company": "Stripe",
           "companySlug": "stripe",
           "ats": "greenhouse",
-          "totalOpenings": 717,
+          "totalOpenings": 716,
           "ok": true
         },
         {
@@ -181,18 +181,18 @@
     },
     "aiGpuOnDemandFloor": {
       "ok": true,
-      "durationMs": 432,
+      "durationMs": 458,
       "H100": {
         "cheapestPerGpuUsdHr": 2.56,
         "provider": "akash-network",
         "gpuModel": "H100 SXM5",
-        "matchedOffers": 9
+        "matchedOffers": 8
       },
       "A100": {
         "cheapestPerGpuUsdHr": 0.56,
         "provider": "akash-network",
         "gpuModel": "A100 SXM4",
-        "matchedOffers": 19
+        "matchedOffers": 21
       },
       "RTX4090": {
         "cheapestPerGpuUsdHr": 0.6,
